@@ -55,11 +55,12 @@
     "id": "5udYAUnUrDY",
     "channelId": "UCF_U2GCKHvDz52jWdizppIA",
     "title": "【LoL】サモリフとTFT？熱血だろ【空澄セナ/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/5udYAUnUrDY/mqdefault.jpg?v=6b0b50be",
+    "thumbnail": "https://i.ytimg.com/vi/5udYAUnUrDY/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=5udYAUnUrDY",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-28T22:10:00Z",
     "startTime": "2026-11-28T22:11:41Z",
+    "endTime": "2026-11-29T04:19:47Z",
     "ttl": "2026-12-05T22:10:00.000Z",
     "streamerId": "asumi_sena"
   },
@@ -223,24 +224,13 @@
     "id": "VIX4iYcT_sM",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【HAPPY HUMBLE BURGER CULT】running a totally normal burger stand !【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/VIX4iYcT_sM/mqdefault.jpg?v=6b09f996",
+    "thumbnail": "https://i.ytimg.com/vi/VIX4iYcT_sM/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=VIX4iYcT_sM",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-28T23:00:00Z",
     "startTime": "2026-11-28T23:00:22Z",
+    "endTime": "2026-11-29T01:15:48Z",
     "ttl": "2026-12-05T23:00:00.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
-    "id": "322470776537",
-    "channelId": "aryakuroha",
-    "title": "✦ running a burger shop :3",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-11-28T23:00:09Z",
-    "startTime": "2026-11-28T23:00:09Z",
-    "platform": "twitch",
-    "ttl": "2026-12-05T23:00:09.000Z",
     "streamerId": "arya_kuroha"
   },
   {
@@ -254,5 +244,17 @@
     "platform": "twitch",
     "ttl": "2026-12-05T12:45:06.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "322470776537",
+    "channelId": "aryakuroha",
+    "title": "✦ running a burger shop :3",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/f7df17a79e23a0e0812e_aryakuroha_322470776537_1795906809//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2943745258",
+    "scheduledStartTime": "2026-11-28T23:00:17Z",
+    "startTime": "2026-11-28T23:00:17Z",
+    "platform": "twitch",
+    "ttl": "2026-12-05T23:00:17.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]

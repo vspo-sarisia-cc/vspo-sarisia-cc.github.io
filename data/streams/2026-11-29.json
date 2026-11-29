@@ -1,5 +1,40 @@
 [
   {
+    "id": "1J-3p_59hDI",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 魔法少女ノ魔女裁判 】#7 ひとりぼっちにはなりたくない【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/1J-3p_59hDI/mqdefault.jpg?v=6b0ba7cd",
+    "url": "https://www.youtube.com/watch?v=1J-3p_59hDI",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-11-29T04:15:00Z",
+    "startTime": "2026-11-29T04:17:30Z",
+    "ttl": "2026-12-06T04:15:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "TE_NLblbwn8",
+    "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
+    "title": "【ペルソナ５ ザ・ロイヤル】#14 久しぶりの強盗活動！！　※ネタバレ注意【ぶいすぽ / 猫汰つな】",
+    "thumbnail": "https://i.ytimg.com/vi/TE_NLblbwn8/mqdefault.jpg?v=6b0baa09",
+    "url": "https://www.youtube.com/watch?v=TE_NLblbwn8",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-11-29T05:00:00Z",
+    "startTime": "2026-11-29T05:04:24Z",
+    "ttl": "2026-12-06T05:00:00.000Z",
+    "streamerId": "nekota_tsuna"
+  },
+  {
+    "id": "O9LN1PB7HtI",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【APEX】久しぶりの2人とエペを楽しむ！ /  といとい、こはくちゃん【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/O9LN1PB7HtI/mqdefault.jpg?v=6b0b12c0",
+    "url": "https://www.youtube.com/watch?v=O9LN1PB7HtI",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-11-29T12:00:00Z",
+    "ttl": "2026-12-06T12:00:00.000Z",
+    "streamerId": "tsumugi_kokage"
+  },
+  {
     "id": "N-YCLiPMgyU",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【DEADLOCK】 never played this game in my life before - prop hunt edition! 【#VSPOEN #RemiaAotsuki】",
@@ -11,6 +46,17 @@
     "streamerId": "remia_aotsuki"
   },
   {
+    "id": "lsYX4IG-BKQ",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【CYBERPUNK 2077】WAKE TF UP SAMURAI, WE GOT A CITY TO BURN ! [PART 1]【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/lsYX4IG-BKQ/mqdefault.jpg?v=6b079473",
+    "url": "https://www.youtube.com/watch?v=lsYX4IG-BKQ",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-11-29T23:00:00Z",
+    "ttl": "2026-12-06T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "9QsInBM5zAo",
     "channelId": "@erissuzukami",
     "title": "【VISAGE】 if you watch this stream u have to buy my merch 【#VSPOEN #ErisSuzukami】",
@@ -18,7 +64,20 @@
     "url": "https://www.youtube.com/watch?v=9QsInBM5zAo",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-29T03:00:00Z",
+    "startTime": "2026-11-29T02:48:11Z",
+    "endTime": "2026-11-29T06:02:11Z",
     "ttl": "2026-12-06T03:00:00.000Z",
+    "streamerId": "eris_suzukami"
+  },
+  {
+    "id": "sWNtsXxVqTw",
+    "channelId": "@erissuzukami",
+    "title": "【VALORANT】 practicing for my showmatch vs. fnatic !!!!【#VSPOEN #ErisSuzukami 】",
+    "thumbnail": "https://i.ytimg.com/vi/sWNtsXxVqTw/mqdefault.jpg?v=6b0bbe89",
+    "url": "https://www.youtube.com/watch?v=sWNtsXxVqTw",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-11-29T11:00:00Z",
+    "ttl": "2026-12-06T11:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
   {
