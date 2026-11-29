@@ -52,6 +52,18 @@
     "streamerId": "kurumi_noah"
   },
   {
+    "id": "5udYAUnUrDY",
+    "channelId": "UCF_U2GCKHvDz52jWdizppIA",
+    "title": "【LoL】サモリフとTFT？熱血だろ【空澄セナ/ぶいすぽっ！】",
+    "thumbnail": "https://i.ytimg.com/vi/5udYAUnUrDY/mqdefault.jpg?v=6b0b50be",
+    "url": "https://www.youtube.com/watch?v=5udYAUnUrDY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-11-28T22:10:00Z",
+    "startTime": "2026-11-28T22:11:41Z",
+    "ttl": "2026-12-05T22:10:00.000Z",
+    "streamerId": "asumi_sena"
+  },
+  {
     "id": "Em5dsa2qKi8",
     "channelId": "UCvUc0m317LWTTPZoBQV479A",
     "title": "【 Apex Legends 】ブロムン・・・😭 w / うるは、りんたん 【ぶいすぽっ！/橘ひなの】",
@@ -215,7 +227,20 @@
     "url": "https://www.youtube.com/watch?v=VIX4iYcT_sM",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-28T23:00:00Z",
+    "startTime": "2026-11-28T23:00:22Z",
     "ttl": "2026-12-05T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
+    "id": "322470776537",
+    "channelId": "aryakuroha",
+    "title": "✦ running a burger shop :3",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
+    "url": "https://www.twitch.tv/aryakuroha",
+    "scheduledStartTime": "2026-11-28T23:00:09Z",
+    "startTime": "2026-11-28T23:00:09Z",
+    "platform": "twitch",
+    "ttl": "2026-12-05T23:00:09.000Z",
     "streamerId": "arya_kuroha"
   },
   {
