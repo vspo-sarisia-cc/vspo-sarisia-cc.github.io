@@ -120,11 +120,12 @@
     "id": "tWmSLnEJjN0",
     "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
     "title": "【雑談】うおーん【ぶいすぽっ！ #銀城サイネ 】",
-    "thumbnail": "https://i.ytimg.com/vi/tWmSLnEJjN0/mqdefault.jpg?v=6b0c8a40",
+    "thumbnail": "https://i.ytimg.com/vi/tWmSLnEJjN0/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=tWmSLnEJjN0",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-29T21:30:00Z",
     "startTime": "2026-11-29T21:31:31Z",
+    "endTime": "2026-11-29T23:59:42Z",
     "ttl": "2026-12-06T21:30:00.000Z",
     "streamerId": "ginjo_saine"
   },
@@ -158,10 +159,12 @@
     "id": "lsYX4IG-BKQ",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【CYBERPUNK 2077】WAKE TF UP SAMURAI, WE GOT A CITY TO BURN ! [PART 1]【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/lsYX4IG-BKQ/mqdefault.jpg?v=6b079473",
+    "thumbnail": "https://i.ytimg.com/vi/lsYX4IG-BKQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=lsYX4IG-BKQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-29T23:00:00Z",
+    "startTime": "2026-11-29T23:12:17Z",
+    "endTime": "2026-11-30T02:28:04Z",
     "ttl": "2026-12-06T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -240,5 +243,17 @@
     "platform": "twitch",
     "ttl": "2026-12-06T09:21:32.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "322487643097",
+    "channelId": "aryakuroha",
+    "title": "✦ wake tf up samurai",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/f8cd158ffb1a2284db17_aryakuroha_322487643097_1795993917//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2944786416",
+    "scheduledStartTime": "2026-11-29T23:12:07Z",
+    "startTime": "2026-11-29T23:12:07Z",
+    "platform": "twitch",
+    "ttl": "2026-12-06T23:12:07.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
