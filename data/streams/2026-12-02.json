@@ -9,5 +9,16 @@
     "scheduledStartTime": "2026-12-02T17:00:00Z",
     "ttl": "2026-12-09T17:00:00.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "BkdcV4a-jV0",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【APEX LEGENDS】epic fps squad !!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/BkdcV4a-jV0/mqdefault.jpg?v=6b09ffd4",
+    "url": "https://www.youtube.com/watch?v=BkdcV4a-jV0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-02T23:00:00Z",
+    "ttl": "2026-12-09T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
