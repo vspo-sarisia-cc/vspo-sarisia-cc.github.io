@@ -59,6 +59,8 @@
     "url": "https://www.youtube.com/watch?v=FEnhn00OWh8",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-30T22:00:00Z",
+    "startTime": "2026-11-30T22:00:09Z",
+    "endTime": "2026-11-30T22:22:43Z",
     "ttl": "2026-12-07T22:00:00.000Z",
     "streamerId": "aizawa_ema"
   },
@@ -118,11 +120,12 @@
     "id": "6dpH5DwVlLI",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【FINALS WEEK】 Back to school..?! 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/6dpH5DwVlLI/mqdefault.jpg?v=6b0a0209",
+    "thumbnail": "https://i.ytimg.com/vi/6dpH5DwVlLI/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=6dpH5DwVlLI",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-30T14:00:00Z",
     "startTime": "2026-11-30T14:01:07Z",
+    "endTime": "2026-11-30T17:47:13Z",
     "ttl": "2026-12-07T14:00:00.000Z",
     "streamerId": "remia_aotsuki"
   },
@@ -130,11 +133,12 @@
     "id": "QhR0OvBggOw",
     "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
     "title": "【FINALS WEEK】Back to school!!!!【#VSPOEN #RikoSolari】",
-    "thumbnail": "https://i.ytimg.com/vi/QhR0OvBggOw/mqdefault.jpg?v=6b0af4bb",
+    "thumbnail": "https://i.ytimg.com/vi/QhR0OvBggOw/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=QhR0OvBggOw",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-30T14:00:00Z",
     "startTime": "2026-11-30T14:01:59Z",
+    "endTime": "2026-11-30T17:46:22Z",
     "ttl": "2026-12-07T14:00:00.000Z",
     "streamerId": "riko_solari"
   },
@@ -155,37 +159,14 @@
     "id": "qMWMVi33nq4",
     "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
     "title": "◤Finals Week◢ VSPO! EN goes back to school | #JunoUmezono #VSPOEN",
-    "thumbnail": "https://i.ytimg.com/vi/qMWMVi33nq4/mqdefault.jpg?v=6b09b6f9",
+    "thumbnail": "https://i.ytimg.com/vi/qMWMVi33nq4/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=qMWMVi33nq4",
     "platform": "youtube",
     "scheduledStartTime": "2026-11-30T14:00:00Z",
     "startTime": "2026-11-30T14:03:40Z",
+    "endTime": "2026-11-30T17:50:29Z",
     "ttl": "2026-12-07T14:00:00.000Z",
     "streamerId": "juno_umezono"
-  },
-  {
-    "id": "316793499762",
-    "channelId": "akarindao",
-    "title": "20時からＤＤ二次会",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_akarindao-320x180.jpg",
-    "url": "https://www.twitch.tv/akarindao",
-    "scheduledStartTime": "2026-11-30T10:25:28Z",
-    "startTime": "2026-11-30T10:25:28Z",
-    "platform": "twitch",
-    "ttl": "2026-12-07T10:25:28.000Z",
-    "streamerId": "yumeno_akari"
-  },
-  {
-    "id": "316306784339",
-    "channelId": "remiaaotsuki",
-    "title": "⌖ sneaky beaky like",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_remiaaotsuki-320x180.jpg",
-    "url": "https://www.twitch.tv/remiaaotsuki",
-    "scheduledStartTime": "2026-11-30T14:01:01Z",
-    "startTime": "2026-11-30T14:01:01Z",
-    "platform": "twitch",
-    "ttl": "2026-12-07T14:01:01.000Z",
-    "streamerId": "remia_aotsuki"
   },
   {
     "id": "316782601457",
@@ -198,5 +179,29 @@
     "platform": "twitch",
     "ttl": "2026-12-07T12:22:22.000Z",
     "streamerId": "kisaragi_ren"
+  },
+  {
+    "id": "316793499762",
+    "channelId": "akarindao",
+    "title": "20時からＤＤ二次会",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3db21f12d63a6fc46373_akarindao_316793499762_1796034328//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2945148122",
+    "scheduledStartTime": "2026-11-30T10:25:33Z",
+    "startTime": "2026-11-30T10:25:33Z",
+    "platform": "twitch",
+    "ttl": "2026-12-07T10:25:33.000Z",
+    "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "316306784339",
+    "channelId": "remiaaotsuki",
+    "title": "⌖ sneaky beaky like",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/ead309d3c9eeeba40ecd_remiaaotsuki_316306784339_1796047261//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2945247365",
+    "scheduledStartTime": "2026-11-30T14:01:11Z",
+    "startTime": "2026-11-30T14:01:11Z",
+    "platform": "twitch",
+    "ttl": "2026-12-07T14:01:11.000Z",
+    "streamerId": "remia_aotsuki"
   }
 ]
