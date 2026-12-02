@@ -20,5 +20,27 @@
     "scheduledStartTime": "2026-12-02T23:00:00Z",
     "ttl": "2026-12-09T23:00:00.000Z",
     "streamerId": "arya_kuroha"
+  },
+  {
+    "id": "HtuUDT4wVaM",
+    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
+    "title": "【APEX LEGENDS】plat grind【#VSPOEN #RikoSolari】",
+    "thumbnail": "https://i.ytimg.com/vi/HtuUDT4wVaM/mqdefault.jpg?v=6b0f407c",
+    "url": "https://www.youtube.com/watch?v=HtuUDT4wVaM",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-02T13:00:00Z",
+    "ttl": "2026-12-09T13:00:00.000Z",
+    "streamerId": "riko_solari"
+  },
+  {
+    "id": "kksusVOZOxY",
+    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
+    "title": "◤Apex Legends◢ practice for ShibuyaHAL customs ! w/ @AxelSyrios | #JunoUmezono #VSPOEN",
+    "thumbnail": "https://i.ytimg.com/vi/kksusVOZOxY/mqdefault.jpg?v=6b0f05d8",
+    "url": "https://www.youtube.com/watch?v=kksusVOZOxY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-02T13:00:00Z",
+    "ttl": "2026-12-09T13:00:00.000Z",
+    "streamerId": "juno_umezono"
   }
 ]
