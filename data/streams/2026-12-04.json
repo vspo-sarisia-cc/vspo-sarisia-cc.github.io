@@ -20,5 +20,16 @@
     "scheduledStartTime": "2026-12-04T03:00:00Z",
     "ttl": "2026-12-11T03:00:00.000Z",
     "streamerId": "narin_mikure"
+  },
+  {
+    "id": "b_ISIvi9AnU",
+    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
+    "title": "【JUST VOLLEYBALL】GAME IS OUT, TIME TO GRIND【#VSPOEN #RikoSolari】",
+    "thumbnail": "https://i.ytimg.com/vi/b_ISIvi9AnU/mqdefault.jpg?v=6b08a69f",
+    "url": "https://www.youtube.com/watch?v=b_ISIvi9AnU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T13:00:00Z",
+    "ttl": "2026-12-11T13:00:00.000Z",
+    "streamerId": "riko_solari"
   }
 ]
