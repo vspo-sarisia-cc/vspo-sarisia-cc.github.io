@@ -7,6 +7,7 @@
     "url": "https://www.youtube.com/watch?v=hlZuvIwyxa8",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "startTime": "2026-12-04T12:00:43Z",
     "ttl": "2026-12-11T12:00:00.000Z",
     "streamerId": "kaga_sumire"
   },
@@ -18,8 +19,34 @@
     "url": "https://www.youtube.com/watch?v=Z7SkIqHwaBg",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "startTime": "2026-12-04T12:00:41Z",
     "ttl": "2026-12-11T12:00:00.000Z",
     "streamerId": "kaga_nazuna"
+  },
+  {
+    "id": "9brOzWkElds",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 魔法少女ノ魔女裁判 】#8 つまりどういうことだってばよ【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/9brOzWkElds/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=9brOzWkElds",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T06:00:00Z",
+    "startTime": "2026-12-04T06:11:45Z",
+    "endTime": "2026-12-04T11:36:39Z",
+    "ttl": "2026-12-11T06:00:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "XtyoLUAD5ss",
+    "channelId": "UCvUc0m317LWTTPZoBQV479A",
+    "title": "【 Apex Legends 】今日は日本で初めてE.T.が公開された日らしい w / えんてぃー３、ツルギ【ぶいすぽっ！/橘ひなの】",
+    "thumbnail": "https://i.ytimg.com/vi/XtyoLUAD5ss/mqdefault.jpg?v=6b129b75",
+    "url": "https://www.youtube.com/watch?v=XtyoLUAD5ss",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T11:00:00Z",
+    "startTime": "2026-12-04T11:03:23Z",
+    "ttl": "2026-12-11T11:00:00.000Z",
+    "streamerId": "tachibana_hinano"
   },
   {
     "id": "-9ik-8fDT7o",
@@ -29,19 +56,57 @@
     "url": "https://www.youtube.com/watch?v=-9ik-8fDT7o",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "startTime": "2026-12-04T12:00:45Z",
     "ttl": "2026-12-11T12:00:00.000Z",
     "streamerId": "hanabusa_lisa"
+  },
+  {
+    "id": "D8GimNZsLKU",
+    "channelId": "UCjXBuHmWkieBApgBhDuJMMQ",
+    "title": "【Delta Force】皆で5v5の爆破モードで遊ぶぞ～💣✨【ぶいすぽ/八雲べに】",
+    "thumbnail": "https://i.ytimg.com/vi/D8GimNZsLKU/mqdefault.jpg?v=6b129621",
+    "url": "https://www.youtube.com/watch?v=D8GimNZsLKU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "startTime": "2026-12-04T12:00:37Z",
+    "ttl": "2026-12-11T12:00:00.000Z",
+    "streamerId": "yakumo_beni"
+  },
+  {
+    "id": "Z4Aix4mu4ts",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "色々な解釈をされるエマ作の紡木こかげ【ぶいすぽっ！/ 藍沢エマ/紡木こかげ/白雪レイド/APEX】",
+    "thumbnail": "https://i.ytimg.com/vi/Z4Aix4mu4ts/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Z4Aix4mu4ts",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T22:00:00Z",
+    "ttl": "2026-12-11T22:00:00.000Z",
+    "streamerId": "aizawa_ema"
   },
   {
     "id": "_YShihc_21s",
     "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
     "title": "【Delta Force】ぶいすぽっＶＳストーリーマーカスタム！！爆破モードで遊ぶ！【ぶいすぽ / 猫汰つな】",
-    "thumbnail": "https://i.ytimg.com/vi/_YShihc_21s/mqdefault.jpg?v=6b0eab4e",
+    "thumbnail": "https://i.ytimg.com/vi/_YShihc_21s/mqdefault.jpg?v=6b12a065",
     "url": "https://www.youtube.com/watch?v=_YShihc_21s",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "startTime": "2026-12-04T12:00:50Z",
     "ttl": "2026-12-11T12:00:00.000Z",
     "streamerId": "nekota_tsuna"
+  },
+  {
+    "id": "nVWKWWq3hnY",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【VALORANT】ウォチパ前に少しだけ【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/nVWKWWq3hnY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=nVWKWWq3hnY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T03:45:00Z",
+    "startTime": "2026-12-04T03:47:42Z",
+    "endTime": "2026-12-04T06:38:14Z",
+    "ttl": "2026-12-11T03:45:00.000Z",
+    "streamerId": "tsumugi_kokage"
   },
   {
     "id": "861DFPo7IVA",
@@ -51,8 +116,46 @@
     "url": "https://www.youtube.com/watch?v=861DFPo7IVA",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T06:40:00Z",
+    "startTime": "2026-12-04T06:41:35Z",
     "ttl": "2026-12-11T06:40:00.000Z",
     "streamerId": "tsumugi_kokage"
+  },
+  {
+    "id": "iH50EqQ_1Pg",
+    "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
+    "title": "【ドラゴンクエストVII Reimagined】もう最終回でしょこれは！！ラスダン乗り込むでい！！！ #15 【 ぶいすぽっ！ / 千燈ゆうひ 】",
+    "thumbnail": "https://i.ytimg.com/vi/iH50EqQ_1Pg/mqdefault.jpg?v=6b12a3b5",
+    "url": "https://www.youtube.com/watch?v=iH50EqQ_1Pg",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T11:30:00Z",
+    "startTime": "2026-12-04T11:30:13Z",
+    "ttl": "2026-12-11T11:30:00.000Z",
+    "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "ssz4xGUEH6I",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【 APEX 】　ゴールドにしがみつけ！！！！！！！！ 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/ssz4xGUEH6I/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ssz4xGUEH6I",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T05:30:00Z",
+    "startTime": "2026-12-04T05:30:02Z",
+    "endTime": "2026-12-04T08:10:26Z",
+    "ttl": "2026-12-11T05:30:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
+    "id": "CXd-PaDDWMk",
+    "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+    "title": "◤  エモクロアTRPG  ◢  ロールシャッハシンドローム  ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+    "thumbnail": "https://i.ytimg.com/vi/CXd-PaDDWMk/mqdefault.jpg?v=6b12baab",
+    "url": "https://www.youtube.com/watch?v=CXd-PaDDWMk",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T13:00:00Z",
+    "startTime": "2026-12-04T13:09:26Z",
+    "ttl": "2026-12-11T13:00:00.000Z",
+    "streamerId": "tatsumaki_chise"
   },
   {
     "id": "8X0Xtq5XiHY",
@@ -66,13 +169,26 @@
     "streamerId": "remia_aotsuki"
   },
   {
+    "id": "T6F9jYRhmrw",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【CYBERPUNK 2077】WE'RE IN NIGHT CITY ! [PART 2]【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/T6F9jYRhmrw/mqdefault.jpg?v=6b0a0078",
+    "url": "https://www.youtube.com/watch?v=T6F9jYRhmrw",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T23:00:00Z",
+    "ttl": "2026-12-11T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "Vg-37kl514g",
     "channelId": "UCKSpM183c85d5V2cW5qaUjA",
     "title": "【Zatsudan 雑談】 short chat n party rumble afterparty :3  【#VSPOEN #NarinMikure】",
-    "thumbnail": "https://i.ytimg.com/vi/Vg-37kl514g/mqdefault.jpg?v=6b0f546b",
+    "thumbnail": "https://i.ytimg.com/vi/Vg-37kl514g/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=Vg-37kl514g",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T03:00:00Z",
+    "startTime": "2026-12-04T03:02:05Z",
+    "endTime": "2026-12-04T04:06:15Z",
     "ttl": "2026-12-11T03:00:00.000Z",
     "streamerId": "narin_mikure"
   },
@@ -84,6 +200,7 @@
     "url": "https://www.youtube.com/watch?v=b_ISIvi9AnU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T13:00:00Z",
+    "startTime": "2026-12-04T13:03:34Z",
     "ttl": "2026-12-11T13:00:00.000Z",
     "streamerId": "riko_solari"
   },
@@ -91,11 +208,37 @@
     "id": "kAX8QzUwoqE",
     "channelId": "@erissuzukami",
     "title": "【League of Legends】 practicing munching mold... 【#VSPOEN #ErisSuzukami】",
-    "thumbnail": "https://i.ytimg.com/vi/kAX8QzUwoqE/mqdefault.jpg?v=6b116aa9",
+    "thumbnail": "https://i.ytimg.com/vi/kAX8QzUwoqE/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=kAX8QzUwoqE",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T06:00:00Z",
+    "startTime": "2026-12-04T06:19:20Z",
+    "endTime": "2026-12-04T09:49:35Z",
     "ttl": "2026-12-11T06:00:00.000Z",
     "streamerId": "eris_suzukami"
+  },
+  {
+    "id": "316799724785",
+    "channelId": "ren_kisaragi__",
+    "title": "Div.F第9節 ミラー＆インタビュー配信w/きゅぴ、ネモさん",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren_kisaragi__-320x180.jpg",
+    "url": "https://www.twitch.tv/ren_kisaragi__",
+    "scheduledStartTime": "2026-12-04T09:40:19Z",
+    "startTime": "2026-12-04T09:40:19Z",
+    "platform": "twitch",
+    "ttl": "2026-12-11T09:40:19.000Z",
+    "streamerId": "kisaragi_ren"
+  },
+  {
+    "id": "316800136817",
+    "channelId": "akarindao",
+    "title": "助けたい、この命",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_akarindao-320x180.jpg",
+    "url": "https://www.twitch.tv/akarindao",
+    "scheduledStartTime": "2026-12-04T11:24:55Z",
+    "startTime": "2026-12-04T11:24:55Z",
+    "platform": "twitch",
+    "ttl": "2026-12-11T11:24:55.000Z",
+    "streamerId": "yumeno_akari"
   }
 ]

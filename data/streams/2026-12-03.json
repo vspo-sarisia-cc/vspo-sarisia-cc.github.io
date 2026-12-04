@@ -328,11 +328,12 @@
     "id": "JV-Tz3TNn2g",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2】 cute girl squad elo grind | Premier【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/JV-Tz3TNn2g/mqdefault.jpg?v=6b0a0361",
+    "thumbnail": "https://i.ytimg.com/vi/JV-Tz3TNn2g/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=JV-Tz3TNn2g",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-03T22:00:00Z",
     "startTime": "2026-12-03T22:08:49Z",
+    "endTime": "2026-12-04T02:10:19Z",
     "ttl": "2026-12-10T22:00:00.000Z",
     "streamerId": "remia_aotsuki"
   },
@@ -374,18 +375,6 @@
     "endTime": "2026-12-03T16:29:42Z",
     "ttl": "2026-12-10T11:30:00.000Z",
     "streamerId": "juno_umezono"
-  },
-  {
-    "id": "316272836177",
-    "channelId": "remiaaotsuki",
-    "title": "Premier ⌖ Grinding elo w/ cute girls @sinisterdoodle @kyuuon @fifigoesree @bluebellscript",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_remiaaotsuki-320x180.jpg",
-    "url": "https://www.twitch.tv/remiaaotsuki",
-    "scheduledStartTime": "2026-12-03T22:08:42Z",
-    "startTime": "2026-12-03T22:08:42Z",
-    "platform": "twitch",
-    "ttl": "2026-12-10T22:08:42.000Z",
-    "streamerId": "remia_aotsuki"
   },
   {
     "id": "316807086578",
@@ -434,6 +423,18 @@
     "platform": "twitch",
     "ttl": "2026-12-10T10:09:11.000Z",
     "streamerId": "shiranami_ramune"
+  },
+  {
+    "id": "316272836177",
+    "channelId": "remiaaotsuki",
+    "title": "Premier ⌖ Grinding elo w/ cute girls @sinisterdoodle @kyuuon @fifigoesree @bluebellscript",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/6aabb500cc0e07cb93b6_remiaaotsuki_316272836177_1796335722//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2948357634",
+    "scheduledStartTime": "2026-12-03T22:08:51Z",
+    "startTime": "2026-12-03T22:08:51Z",
+    "platform": "twitch",
+    "ttl": "2026-12-10T22:08:51.000Z",
+    "streamerId": "remia_aotsuki"
   },
   {
     "id": "322538371289",

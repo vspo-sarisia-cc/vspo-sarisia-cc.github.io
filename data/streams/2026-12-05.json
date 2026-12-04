@@ -1,5 +1,16 @@
 [
   {
+    "id": "RFxr7b3cag0",
+    "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
+    "title": "【アズールプロミリア】きゃわいい世界にきゃわな女の子達！！！♡【ぶいすぽ/花芽なずな】",
+    "thumbnail": "https://i.ytimg.com/vi/RFxr7b3cag0/mqdefault.jpg?v=6b0fea4b",
+    "url": "https://www.youtube.com/watch?v=RFxr7b3cag0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-05T04:00:00Z",
+    "ttl": "2026-12-12T04:00:00.000Z",
+    "streamerId": "kaga_nazuna"
+  },
+  {
     "id": "wPt0KZ32GXQ",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【SNOWFALL SERENADE: #4Seasons】 Getting a bit chilly now ❄️🌬️【#VSPOEN #RemiaAotsuki】",
@@ -22,14 +33,25 @@
     "streamerId": "riko_solari"
   },
   {
+    "id": "34HzEsjj8GU",
+    "channelId": "@erissuzukami",
+    "title": "【League of Legends】 i wanna be yorick irl and have a girlfriend 【#VSPOEN #ErisSuzukami】",
+    "thumbnail": "https://i.ytimg.com/vi/34HzEsjj8GU/mqdefault.jpg?v=6b116c8d",
+    "url": "https://www.youtube.com/watch?v=34HzEsjj8GU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-05T00:00:00Z",
+    "ttl": "2026-12-12T00:00:00.000Z",
+    "streamerId": "eris_suzukami"
+  },
+  {
     "id": "d9UyVbZeV0A",
     "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
     "title": "◤GTA VI #7◢ i wonder what crazy things we'll run into this time.. (18+ only) | #JunoUmezono #VSPO",
     "thumbnail": "https://i.ytimg.com/vi/d9UyVbZeV0A/mqdefault.jpg?v=6b11fadb",
     "url": "https://www.youtube.com/watch?v=d9UyVbZeV0A",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-05T13:00:00Z",
-    "ttl": "2026-12-12T13:00:00.000Z",
+    "scheduledStartTime": "2026-12-05T12:53:00Z",
+    "ttl": "2026-12-12T12:53:00.000Z",
     "streamerId": "juno_umezono"
   }
 ]
