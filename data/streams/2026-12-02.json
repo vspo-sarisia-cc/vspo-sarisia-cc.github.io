@@ -146,11 +146,12 @@
     "id": "e9e6atez0tE",
     "channelId": "UCD5W21JqNMv_tV9nfjvF9sw",
     "title": "【 スト６】おはよーー【 ぶいすぽっ！/紫宮るな 】",
-    "thumbnail": "https://i.ytimg.com/vi/e9e6atez0tE/mqdefault.jpg?v=6b10aba5",
+    "thumbnail": "https://i.ytimg.com/vi/e9e6atez0tE/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=e9e6atez0tE",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-02T23:35:00Z",
     "startTime": "2026-12-02T23:50:35Z",
+    "endTime": "2026-12-03T02:00:28Z",
     "ttl": "2026-12-09T23:35:00.000Z",
     "streamerId": "shinomiya_runa"
   },
@@ -275,7 +276,7 @@
     "id": "y23mA8JygLo",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2】 Valorant player trying CS2 for the first time?! 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/y23mA8JygLo/mqdefault.jpg?v=6b0a05ae",
+    "thumbnail": "https://i.ytimg.com/vi/y23mA8JygLo/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=y23mA8JygLo",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-02T17:00:00Z",
@@ -288,11 +289,12 @@
     "id": "BkdcV4a-jV0",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【APEX LEGENDS】epic fps squad !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/BkdcV4a-jV0/mqdefault.jpg?v=6b109fa1",
+    "thumbnail": "https://i.ytimg.com/vi/BkdcV4a-jV0/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=BkdcV4a-jV0",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-02T23:00:00Z",
     "startTime": "2026-12-02T23:01:06Z",
+    "endTime": "2026-12-03T01:11:28Z",
     "ttl": "2026-12-09T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -321,18 +323,6 @@
     "endTime": "2026-12-02T19:05:08Z",
     "ttl": "2026-12-09T14:00:00.000Z",
     "streamerId": "juno_umezono"
-  },
-  {
-    "id": "322528788953",
-    "channelId": "aryakuroha",
-    "title": "✦ epic fps squad !1!",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-02T23:00:21Z",
-    "startTime": "2026-12-02T23:00:21Z",
-    "platform": "twitch",
-    "ttl": "2026-12-09T23:00:21.000Z",
-    "streamerId": "arya_kuroha"
   },
   {
     "id": "316801961970",
@@ -381,5 +371,17 @@
     "platform": "twitch",
     "ttl": "2026-12-09T17:02:16.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "322528788953",
+    "channelId": "aryakuroha",
+    "title": "✦ epic fps squad !1!",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/25cbdb3fb4761526f6dd_aryakuroha_322528788953_1796252421//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2947492489",
+    "scheduledStartTime": "2026-12-02T23:00:30Z",
+    "startTime": "2026-12-02T23:00:30Z",
+    "platform": "twitch",
+    "ttl": "2026-12-09T23:00:30.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]

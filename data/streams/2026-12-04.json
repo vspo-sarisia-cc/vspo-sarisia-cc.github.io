@@ -1,5 +1,60 @@
 [
   {
+    "id": "hlZuvIwyxa8",
+    "channelId": "UCyLGcqYs7RsBb3L0SJfzGYA",
+    "title": "【Delta Force】みんなでわちゃわちゃ爆破カスタムだ！【ぶいすぽっ！/花芽すみれ】",
+    "thumbnail": "https://i.ytimg.com/vi/hlZuvIwyxa8/mqdefault.jpg?v=6b0fbeea",
+    "url": "https://www.youtube.com/watch?v=hlZuvIwyxa8",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "ttl": "2026-12-11T12:00:00.000Z",
+    "streamerId": "kaga_sumire"
+  },
+  {
+    "id": "Z7SkIqHwaBg",
+    "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
+    "title": "【DeltaForce】ぶいすぽとストリーマー達とデルタフォースで爆破対決！！【ぶいすぽ/花芽なずな】",
+    "thumbnail": "https://i.ytimg.com/vi/Z7SkIqHwaBg/mqdefault.jpg?v=6b0fea93",
+    "url": "https://www.youtube.com/watch?v=Z7SkIqHwaBg",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "ttl": "2026-12-11T12:00:00.000Z",
+    "streamerId": "kaga_nazuna"
+  },
+  {
+    "id": "-9ik-8fDT7o",
+    "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+    "title": "【Delta Force】配信者１０人でわちゃわちゃ5v5爆破モード！！【ぶいすぽっ！/英リサ】",
+    "thumbnail": "https://i.ytimg.com/vi/-9ik-8fDT7o/mqdefault.jpg?v=6b112229",
+    "url": "https://www.youtube.com/watch?v=-9ik-8fDT7o",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "ttl": "2026-12-11T12:00:00.000Z",
+    "streamerId": "hanabusa_lisa"
+  },
+  {
+    "id": "_YShihc_21s",
+    "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
+    "title": "【Delta Force】ぶいすぽっＶＳストーリーマーカスタム！！爆破モードで遊ぶ！【ぶいすぽ / 猫汰つな】",
+    "thumbnail": "https://i.ytimg.com/vi/_YShihc_21s/mqdefault.jpg?v=6b0eab4e",
+    "url": "https://www.youtube.com/watch?v=_YShihc_21s",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T12:00:00Z",
+    "ttl": "2026-12-11T12:00:00.000Z",
+    "streamerId": "nekota_tsuna"
+  },
+  {
+    "id": "861DFPo7IVA",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【ウォチパ】VCT Pacific Kickoff Japan QualifierPlayoffs Day3 AMHR vs DFM / LFT vs FL戦 【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/861DFPo7IVA/mqdefault.jpg?v=6b11ad67",
+    "url": "https://www.youtube.com/watch?v=861DFPo7IVA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T06:40:00Z",
+    "ttl": "2026-12-11T06:40:00.000Z",
+    "streamerId": "tsumugi_kokage"
+  },
+  {
     "id": "8X0Xtq5XiHY",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2】  Pt.3 did my student improve? @SinisterDoodle  【#VSPOEN #RemiaAotsuki】",
@@ -31,5 +86,16 @@
     "scheduledStartTime": "2026-12-04T13:00:00Z",
     "ttl": "2026-12-11T13:00:00.000Z",
     "streamerId": "riko_solari"
+  },
+  {
+    "id": "kAX8QzUwoqE",
+    "channelId": "@erissuzukami",
+    "title": "【League of Legends】 practicing munching mold... 【#VSPOEN #ErisSuzukami】",
+    "thumbnail": "https://i.ytimg.com/vi/kAX8QzUwoqE/mqdefault.jpg?v=6b116aa9",
+    "url": "https://www.youtube.com/watch?v=kAX8QzUwoqE",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-04T06:00:00Z",
+    "ttl": "2026-12-11T06:00:00.000Z",
+    "streamerId": "eris_suzukami"
   }
 ]
