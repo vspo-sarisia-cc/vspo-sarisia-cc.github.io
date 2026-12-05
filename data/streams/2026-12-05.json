@@ -1,5 +1,17 @@
 [
   {
+    "id": "4jbKEuBlVuI",
+    "channelId": "UCyLGcqYs7RsBb3L0SJfzGYA",
+    "title": "よう太陽【ぶいすぽっ！/花芽すみれ】",
+    "thumbnail": "https://i.ytimg.com/vi/4jbKEuBlVuI/mqdefault.jpg?v=6b1367bc",
+    "url": "https://www.youtube.com/watch?v=4jbKEuBlVuI",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-05T01:30:00Z",
+    "startTime": "2026-12-05T01:36:44Z",
+    "ttl": "2026-12-12T01:30:00.000Z",
+    "streamerId": "kaga_sumire"
+  },
+  {
     "id": "RFxr7b3cag0",
     "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
     "title": "【アズールプロミリア】きゃわいい世界にきゃわな女の子達！！！♡【ぶいすぽ/花芽なずな】",
@@ -33,6 +45,18 @@
     "streamerId": "tsumugi_kokage"
   },
   {
+    "id": "wdauhKHSoqU",
+    "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
+    "title": "【スト6】見えてきたね、マスター【ぶいすぽっ！ #銀城サイネ 】",
+    "thumbnail": "https://i.ytimg.com/vi/wdauhKHSoqU/mqdefault.jpg?v=6b13794f",
+    "url": "https://www.youtube.com/watch?v=wdauhKHSoqU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-05T03:00:00Z",
+    "startTime": "2026-12-05T03:01:31Z",
+    "ttl": "2026-12-12T03:00:00.000Z",
+    "streamerId": "ginjo_saine"
+  },
+  {
     "id": "wPt0KZ32GXQ",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【SNOWFALL SERENADE: #4Seasons】 Getting a bit chilly now ❄️🌬️【#VSPOEN #RemiaAotsuki】",
@@ -62,6 +86,7 @@
     "url": "https://www.youtube.com/watch?v=34HzEsjj8GU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-05T00:00:00Z",
+    "startTime": "2026-12-05T00:00:48Z",
     "ttl": "2026-12-12T00:00:00.000Z",
     "streamerId": "eris_suzukami"
   },

@@ -55,7 +55,7 @@
     "id": "XtyoLUAD5ss",
     "channelId": "UCvUc0m317LWTTPZoBQV479A",
     "title": "【 Apex Legends 】今日は日本で初めてE.T.が公開された日らしい w / えんてぃー３、ツルギ→パカちゃん、メイカちゃん【ぶいすぽっ！/橘ひなの】",
-    "thumbnail": "https://i.ytimg.com/vi/XtyoLUAD5ss/mqdefault.jpg?v=6b129b75",
+    "thumbnail": "https://i.ytimg.com/vi/XtyoLUAD5ss/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=XtyoLUAD5ss",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T11:00:00Z",
@@ -106,11 +106,13 @@
   {
     "id": "Z4Aix4mu4ts",
     "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
-    "title": "色々な解釈をされるエマ作の紡木こかげ【ぶいすぽっ！/ 藍沢エマ/紡木こかげ/白雪レイド/APEX】",
+    "title": "白雪レイドに心配されるくらい磨かれ始めてるつむ【ぶいすぽっ！/ 藍沢エマ/紡木こかげ/白雪レイド/APEX】",
     "thumbnail": "https://i.ytimg.com/vi/Z4Aix4mu4ts/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=Z4Aix4mu4ts",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T22:00:00Z",
+    "startTime": "2026-12-04T22:00:08Z",
+    "endTime": "2026-12-04T22:20:03Z",
     "ttl": "2026-12-11T22:00:00.000Z",
     "streamerId": "aizawa_ema"
   },
@@ -196,21 +198,24 @@
     "id": "8X0Xtq5XiHY",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2】  Pt.3 did my student improve? @SinisterDoodle  【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/8X0Xtq5XiHY/mqdefault.jpg?v=6b0a044d",
+    "thumbnail": "https://i.ytimg.com/vi/8X0Xtq5XiHY/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=8X0Xtq5XiHY",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T22:00:00Z",
+    "startTime": "2026-12-04T21:59:28Z",
+    "endTime": "2026-12-05T01:31:04Z",
     "ttl": "2026-12-11T22:00:00.000Z",
     "streamerId": "remia_aotsuki"
   },
   {
-    "id": "T6F9jYRhmrw",
+    "id": "rP43H6EY7b0",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
-    "title": "【CYBERPUNK 2077】WE'RE IN NIGHT CITY ! [PART 2]【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/T6F9jYRhmrw/mqdefault.jpg?v=6b0a0078",
-    "url": "https://www.youtube.com/watch?v=T6F9jYRhmrw",
+    "title": "【GTA VI】CHAPTER 3 ADVENTURES !! [PART 6]【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/rP43H6EY7b0/mqdefault.jpg?v=6b0d063b",
+    "url": "https://www.youtube.com/watch?v=rP43H6EY7b0",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-04T23:00:00Z",
+    "startTime": "2026-12-04T23:00:26Z",
     "ttl": "2026-12-11T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -288,5 +293,17 @@
     "platform": "twitch",
     "ttl": "2026-12-11T11:25:00.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "316276467409",
+    "channelId": "remiaaotsuki",
+    "title": "⌖ Last time with @sinisterdoodle before I depart",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/426a1daf8127dbf86770_remiaaotsuki_316276467409_1796421560//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2949276531",
+    "scheduledStartTime": "2026-12-04T21:59:30Z",
+    "startTime": "2026-12-04T21:59:30Z",
+    "platform": "twitch",
+    "ttl": "2026-12-11T21:59:30.000Z",
+    "streamerId": "remia_aotsuki"
   }
 ]
