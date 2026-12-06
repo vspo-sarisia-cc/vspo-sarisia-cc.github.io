@@ -364,18 +364,6 @@
     "streamerId": "juno_umezono"
   },
   {
-    "id": "316807000561",
-    "channelId": "shinomiya_runa",
-    "title": "ドライブやるんだ",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shinomiya_runa-320x180.jpg",
-    "url": "https://www.twitch.tv/shinomiya_runa",
-    "scheduledStartTime": "2026-12-05T21:47:16Z",
-    "startTime": "2026-12-05T21:47:16Z",
-    "platform": "twitch",
-    "ttl": "2026-12-12T21:47:16.000Z",
-    "streamerId": "shinomiya_runa"
-  },
-  {
     "id": "316878312179",
     "channelId": "ren_kisaragi__",
     "title": "#始祖降臨祭 を沢山楽しみに来たw/べに、るな",
@@ -386,6 +374,18 @@
     "platform": "twitch",
     "ttl": "2026-12-12T10:52:45.000Z",
     "streamerId": "kisaragi_ren"
+  },
+  {
+    "id": "316807000561",
+    "channelId": "shinomiya_runa",
+    "title": "ドライブやるんだ",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5f3d099dd3bcdb184119_shinomiya_runa_316807000561_1796507236//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2950401776",
+    "scheduledStartTime": "2026-12-05T21:47:21Z",
+    "startTime": "2026-12-05T21:47:21Z",
+    "platform": "twitch",
+    "ttl": "2026-12-12T21:47:21.000Z",
+    "streamerId": "shinomiya_runa"
   },
   {
     "id": "316805683569",
