@@ -1,24 +1,46 @@
 [
   {
-    "id": "YbhQRC-48JY",
-    "channelId": "@erissuzukami",
-    "title": "【DUOLINGO】BRAIN TRAINING!!! ( • ̀ω•́ )✧【#VSPOEN #ErisSuzukami 】",
-    "thumbnail": "https://i.ytimg.com/vi/YbhQRC-48JY/mqdefault.jpg?v=6b117a85",
-    "url": "https://www.youtube.com/watch?v=YbhQRC-48JY",
+    "id": "414DKTxpa70",
+    "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
+    "title": "〖 VALO 〗ゆいぴと一緒にダイヤに行きたいんじゃ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+    "thumbnail": "https://i.ytimg.com/vi/414DKTxpa70/mqdefault.jpg?v=6b154f19",
+    "url": "https://www.youtube.com/watch?v=414DKTxpa70",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-07T03:00:00Z",
     "ttl": "2026-12-14T03:00:00.000Z",
-    "streamerId": "eris_suzukami"
+    "streamerId": "yano_kuromu"
   },
   {
-    "id": "BvhYPS8gBsI",
-    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
-    "title": "◤Deadlock◢ the best way to keep your team alive is to k*ll the enemy | #JunoUmezono #VSPOEN",
-    "thumbnail": "https://i.ytimg.com/vi/BvhYPS8gBsI/mqdefault.jpg?v=6b0dbfe9",
-    "url": "https://www.youtube.com/watch?v=BvhYPS8gBsI",
+    "id": "r-JCc9fJVPc",
+    "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
+    "title": "【How They Built the Pyramids】馬鹿ども建設【 ぶいすぽっ！ / 千燈ゆうひ 】",
+    "thumbnail": "https://i.ytimg.com/vi/r-JCc9fJVPc/mqdefault.jpg?v=6b157743",
+    "url": "https://www.youtube.com/watch?v=r-JCc9fJVPc",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-07T14:00:00Z",
-    "ttl": "2026-12-14T14:00:00.000Z",
-    "streamerId": "juno_umezono"
+    "scheduledStartTime": "2026-12-07T12:00:00Z",
+    "ttl": "2026-12-14T12:00:00.000Z",
+    "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "CFCO8wPYXg8",
+    "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
+    "title": "【Counter-Strike 2】 my last CS2 stream (before my break) 【#VSPOEN #RemiaAotsuki】",
+    "thumbnail": "https://i.ytimg.com/vi/CFCO8wPYXg8/mqdefault.jpg?v=6b159481",
+    "url": "https://www.youtube.com/watch?v=CFCO8wPYXg8",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-07T15:00:00Z",
+    "ttl": "2026-12-14T15:00:00.000Z",
+    "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "YbhQRC-48JY",
+    "channelId": "@erissuzukami",
+    "title": "【DUOLINGO】BRAIN TRAINING!!! ( • ̀ω•́ )✧【 #VSPOEN #ErisSuzukami 】",
+    "thumbnail": "https://i.ytimg.com/vi/YbhQRC-48JY/mqdefault.jpg?v=6b117a85",
+    "url": "https://www.youtube.com/watch?v=YbhQRC-48JY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-07T01:00:00Z",
+    "ttl": "2026-12-14T01:00:00.000Z",
+    "streamerId": "eris_suzukami"
   }
 ]
