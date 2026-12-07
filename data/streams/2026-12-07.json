@@ -1,5 +1,17 @@
 [
   {
+    "id": "IHAxaYplByA",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 APEX 】努力は裏切らないだとか【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/IHAxaYplByA/mqdefault.jpg?v=6b1657ca",
+    "url": "https://www.youtube.com/watch?v=IHAxaYplByA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-07T07:00:00Z",
+    "startTime": "2026-12-07T07:02:13Z",
+    "ttl": "2026-12-14T07:00:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
     "id": "414DKTxpa70",
     "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
     "title": "〖 VALO 〗ゆいぴと一緒にダイヤに行きたいんじゃ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
@@ -7,6 +19,7 @@
     "url": "https://www.youtube.com/watch?v=414DKTxpa70",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-07T03:00:00Z",
+    "startTime": "2026-12-07T03:00:44Z",
     "ttl": "2026-12-14T03:00:00.000Z",
     "streamerId": "yano_kuromu"
   },
@@ -36,10 +49,12 @@
     "id": "YbhQRC-48JY",
     "channelId": "@erissuzukami",
     "title": "【DUOLINGO】BRAIN TRAINING!!! ( • ̀ω•́ )✧【 #VSPOEN #ErisSuzukami 】",
-    "thumbnail": "https://i.ytimg.com/vi/YbhQRC-48JY/mqdefault.jpg?v=6b117a85",
+    "thumbnail": "https://i.ytimg.com/vi/YbhQRC-48JY/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=YbhQRC-48JY",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-07T01:00:00Z",
+    "startTime": "2026-12-07T01:05:10Z",
+    "endTime": "2026-12-07T03:51:05Z",
     "ttl": "2026-12-14T01:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
@@ -53,5 +68,17 @@
     "scheduledStartTime": "2026-12-07T14:00:00Z",
     "ttl": "2026-12-14T14:00:00.000Z",
     "streamerId": "juno_umezono"
+  },
+  {
+    "id": "316885760627",
+    "channelId": "shinomiya_runa",
+    "title": "ドライブやるんだ",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b6bd042264b86e0167a9_shinomiya_runa_316885760627_1796604804//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2951587922",
+    "scheduledStartTime": "2026-12-07T00:53:30Z",
+    "startTime": "2026-12-07T00:53:30Z",
+    "platform": "twitch",
+    "ttl": "2026-12-14T00:53:30.000Z",
+    "streamerId": "shinomiya_runa"
   }
 ]
