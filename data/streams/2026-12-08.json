@@ -1,5 +1,29 @@
 [
   {
+    "id": "DYX7_MDYgio",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 魔法少女ノ魔女裁判 】#11 アンアンちゃん今日もかわいいね^^【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/DYX7_MDYgio/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=DYX7_MDYgio",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T03:05:00Z",
+    "startTime": "2026-12-08T03:10:35Z",
+    "endTime": "2026-12-08T06:47:21Z",
+    "ttl": "2026-12-15T03:05:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "MKqW9LoCP0c",
+    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
+    "title": "【ストリートファイターリーグ JAPAN 2026】Div.S 第10節ミラー&インタビュー配信👊【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/MKqW9LoCP0c/mqdefault.jpg?v=6b176df2",
+    "url": "https://www.youtube.com/watch?v=MKqW9LoCP0c",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T09:40:00Z",
+    "ttl": "2026-12-15T09:40:00.000Z",
+    "streamerId": "kaminari_qpi"
+  },
+  {
     "id": "wlKZdHIae9A",
     "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
     "title": "〖 OW 〗けっつん達とカスタムやるぜ❣️❣️❣️❣️の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
@@ -9,6 +33,44 @@
     "scheduledStartTime": "2026-12-08T11:00:00Z",
     "ttl": "2026-12-15T11:00:00.000Z",
     "streamerId": "yano_kuromu"
+  },
+  {
+    "id": "uD9O0fhY87Q",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【 APEX 】　G1いくぞおおおおおおおお！！！！！！！！ 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/uD9O0fhY87Q/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uD9O0fhY87Q",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T02:00:00Z",
+    "startTime": "2026-12-08T01:58:31Z",
+    "endTime": "2026-12-08T06:04:38Z",
+    "ttl": "2026-12-15T02:00:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
+    "id": "frnqd8GSgY0",
+    "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+    "title": "◤   League of Legends  ◢  ゆうひ先輩とDUOランクいかせていただくが2連敗したら即解散  ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+    "thumbnail": "https://i.ytimg.com/vi/frnqd8GSgY0/mqdefault.jpg?v=6b17984d",
+    "url": "https://www.youtube.com/watch?v=frnqd8GSgY0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T06:00:00Z",
+    "startTime": "2026-12-08T06:03:31Z",
+    "ttl": "2026-12-15T06:00:00.000Z",
+    "streamerId": "tatsumaki_chise"
+  },
+  {
+    "id": "OuK-0pBLFlI",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【GTA VI】THE BIGGEST BANK HEIST OF OUR LIVES !! [PART 7]【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/OuK-0pBLFlI/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=OuK-0pBLFlI",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T00:00:00Z",
+    "startTime": "2026-12-08T00:00:17Z",
+    "endTime": "2026-12-08T04:30:18Z",
+    "ttl": "2026-12-15T00:00:00.000Z",
+    "streamerId": "arya_kuroha"
   },
   {
     "id": "VduUBs1n9Dw",
@@ -29,18 +91,56 @@
     "url": "https://www.youtube.com/watch?v=2U7dm1Y2AsI",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-08T06:00:00Z",
+    "startTime": "2026-12-08T07:02:43Z",
     "ttl": "2026-12-15T06:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
   {
     "id": "BvhYPS8gBsI",
     "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
-    "title": "◤Deadlock◢ i did not sleep | #JunoUmezono #VSPOEN",
+    "title": "◤Deadlock◢ i did not sleep but we are gaming w/ @VantacrowBringer | #JunoUmezono #VSPOEN",
     "thumbnail": "https://i.ytimg.com/vi/BvhYPS8gBsI/mqdefault.jpg?v=6b171c9e",
     "url": "https://www.youtube.com/watch?v=BvhYPS8gBsI",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-08T05:00:00Z",
+    "startTime": "2026-12-08T04:54:56Z",
     "ttl": "2026-12-15T05:00:00.000Z",
     "streamerId": "juno_umezono"
+  },
+  {
+    "id": "316828184946",
+    "channelId": "sendo_yuuhi",
+    "title": "ちーたまとヅオ 2連敗したら即解散",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sendo_yuuhi-320x180.jpg",
+    "url": "https://www.twitch.tv/sendo_yuuhi",
+    "scheduledStartTime": "2026-12-08T06:01:36Z",
+    "startTime": "2026-12-08T06:01:36Z",
+    "platform": "twitch",
+    "ttl": "2026-12-15T06:01:36.000Z",
+    "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "316816587377",
+    "channelId": "shinomiya_runa",
+    "title": "ドライブやる",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b54fff8bdbf42c463325_shinomiya_runa_316816587377_1796695630//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2952539374",
+    "scheduledStartTime": "2026-12-08T02:07:15Z",
+    "startTime": "2026-12-08T02:07:15Z",
+    "platform": "twitch",
+    "ttl": "2026-12-15T02:07:15.000Z",
+    "streamerId": "shinomiya_runa"
+  },
+  {
+    "id": "322610614873",
+    "channelId": "aryakuroha",
+    "title": "✦ 渋ハルカスタム ! IKZ !!",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/bf6ebe742c61daf9fcf7_aryakuroha_322610614873_1796688005//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2952432248",
+    "scheduledStartTime": "2026-12-08T00:00:14Z",
+    "startTime": "2026-12-08T00:00:14Z",
+    "platform": "twitch",
+    "ttl": "2026-12-15T00:00:14.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
