@@ -20,5 +20,39 @@
     "scheduledStartTime": "2026-12-09T12:00:00Z",
     "ttl": "2026-12-16T12:00:00.000Z",
     "streamerId": "yano_kuromu"
+  },
+  {
+    "id": "3Xu7CW6L4Nk",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【VALORANT】今ACT昇格戦全負け【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/3Xu7CW6L4Nk/mqdefault.jpg?v=6b18a28c",
+    "url": "https://www.youtube.com/watch?v=3Xu7CW6L4Nk",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-09T00:45:00Z",
+    "startTime": "2026-12-09T00:51:05Z",
+    "ttl": "2026-12-16T00:45:00.000Z",
+    "streamerId": "tsumugi_kokage"
+  },
+  {
+    "id": "iWHK3ZEvlM8",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【APEX LEGENDS】solo fun !!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/iWHK3ZEvlM8/mqdefault.jpg?v=6b1609cb",
+    "url": "https://www.youtube.com/watch?v=iWHK3ZEvlM8",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-09T23:00:00Z",
+    "ttl": "2026-12-16T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
+    "id": "WWiUCO0ojQY",
+    "channelId": "@erissuzukami",
+    "title": "【DEADLOCK】 deadlock full stack yay :3 【#VSPOEN #ErisSuzukami】",
+    "thumbnail": "https://i.ytimg.com/vi/WWiUCO0ojQY/mqdefault.jpg?v=6b1558ec",
+    "url": "https://www.youtube.com/watch?v=WWiUCO0ojQY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-09T09:30:00Z",
+    "ttl": "2026-12-16T09:30:00.000Z",
+    "streamerId": "eris_suzukami"
   }
 ]

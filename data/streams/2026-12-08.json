@@ -42,7 +42,7 @@
     "id": "NiGOAVtjicA",
     "channelId": "UCvUc0m317LWTTPZoBQV479A",
     "title": "【 Apex Legends 】おにゅー感度 w / 渋ハル、レイード【ぶいすぽっ！/橘ひなの】",
-    "thumbnail": "https://i.ytimg.com/vi/NiGOAVtjicA/mqdefault.jpg?v=6b17fe8a",
+    "thumbnail": "https://i.ytimg.com/vi/NiGOAVtjicA/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=NiGOAVtjicA",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-08T13:00:00Z",
@@ -85,8 +85,23 @@
     "url": "https://www.youtube.com/watch?v=bPUX_KF8cZw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-08T22:00:00Z",
+    "startTime": "2026-12-08T22:00:07Z",
+    "endTime": "2026-12-08T22:20:38Z",
     "ttl": "2026-12-15T22:00:00.000Z",
     "streamerId": "aizawa_ema"
+  },
+  {
+    "id": "emUDabrzUaQ",
+    "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
+    "title": "実は珍しい朝雑【ぶいすぽ / 猫汰つな】",
+    "thumbnail": "https://i.ytimg.com/vi/emUDabrzUaQ/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=emUDabrzUaQ",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T23:30:00Z",
+    "startTime": "2026-12-08T23:30:49Z",
+    "endTime": "2026-12-09T01:39:55Z",
+    "ttl": "2026-12-15T23:30:00.000Z",
+    "streamerId": "nekota_tsuna"
   },
   {
     "id": "wbeeF8L6PQg",
@@ -131,23 +146,13 @@
     "id": "grjY5L-ptNo",
     "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
     "title": "【 APEX 】　レッツゴープラチナ！！！！！！！！ 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-    "thumbnail": "https://i.ytimg.com/vi/grjY5L-ptNo/mqdefault.jpg?v=6b185e5f",
+    "thumbnail": "https://i.ytimg.com/vi/grjY5L-ptNo/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=grjY5L-ptNo",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-08T19:45:00Z",
     "startTime": "2026-12-08T19:48:13Z",
+    "endTime": "2026-12-09T00:18:48Z",
     "ttl": "2026-12-15T19:45:00.000Z",
-    "streamerId": "choya_hanabi"
-  },
-  {
-    "id": "tydyS55tJ1E",
-    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
-    "title": "【朝活雑談】　おはよ！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-    "thumbnail": "https://i.ytimg.com/vi/tydyS55tJ1E/mqdefault.jpg?v=6b1814ce",
-    "url": "https://www.youtube.com/watch?v=tydyS55tJ1E",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-08T22:00:00Z",
-    "ttl": "2026-12-15T22:00:00.000Z",
     "streamerId": "choya_hanabi"
   },
   {
@@ -177,6 +182,19 @@
     "streamerId": "tatsumaki_chise"
   },
   {
+    "id": "T6F9jYRhmrw",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【CYBERPUNK 2077】WE'RE IN NIGHT CITY ! [PART 2]【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/T6F9jYRhmrw/mqdefault.jpg?v=6b0a0078",
+    "url": "https://www.youtube.com/watch?v=T6F9jYRhmrw",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-08T23:00:00Z",
+    "startTime": "2026-12-08T23:04:43Z",
+    "endTime": "2026-12-09T03:11:09Z",
+    "ttl": "2026-12-15T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "OuK-0pBLFlI",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【GTA VI】THE BIGGEST BANK HEIST OF OUR LIVES !! [PART 7]【#VSPOEN #AryaKuroha】",
@@ -193,7 +211,7 @@
     "id": "VduUBs1n9Dw",
     "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
     "title": "【APEX LEGENDS】diamond shenanigans【#VSPOEN #RikoSolari】",
-    "thumbnail": "https://i.ytimg.com/vi/VduUBs1n9Dw/mqdefault.jpg?v=6b1305c0",
+    "thumbnail": "https://i.ytimg.com/vi/VduUBs1n9Dw/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=VduUBs1n9Dw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-08T13:00:00Z",
@@ -229,18 +247,6 @@
     "streamerId": "juno_umezono"
   },
   {
-    "id": "316819858289",
-    "channelId": "akarindao",
-    "title": "緊急 深夜のゴミ拾い",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_akarindao-320x180.jpg",
-    "url": "https://www.twitch.tv/akarindao",
-    "scheduledStartTime": "2026-12-08T17:59:06Z",
-    "startTime": "2026-12-08T17:59:06Z",
-    "platform": "twitch",
-    "ttl": "2026-12-15T17:59:06.000Z",
-    "streamerId": "yumeno_akari"
-  },
-  {
     "id": "316816587377",
     "channelId": "shinomiya_runa",
     "title": "ドライブやる",
@@ -251,6 +257,18 @@
     "platform": "twitch",
     "ttl": "2026-12-15T02:07:15.000Z",
     "streamerId": "shinomiya_runa"
+  },
+  {
+    "id": "316819858289",
+    "channelId": "akarindao",
+    "title": "緊急 深夜のゴミ拾い",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/116266ae74be3b22f2da_akarindao_316819858289_1796752746//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2953048470",
+    "scheduledStartTime": "2026-12-08T17:59:11Z",
+    "startTime": "2026-12-08T17:59:11Z",
+    "platform": "twitch",
+    "ttl": "2026-12-15T17:59:11.000Z",
+    "streamerId": "yumeno_akari"
   },
   {
     "id": "316818711921",
@@ -275,6 +293,30 @@
     "platform": "twitch",
     "ttl": "2026-12-15T06:01:42.000Z",
     "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "318604454372",
+    "channelId": "remiaaotsuki",
+    "title": "premier ⌖ gold gold gold",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/a06120ed2049693c07d5_remiaaotsuki_318604454372_1796761815//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2953178043",
+    "scheduledStartTime": "2026-12-08T20:30:22Z",
+    "startTime": "2026-12-08T20:30:22Z",
+    "platform": "twitch",
+    "ttl": "2026-12-15T20:30:22.000Z",
+    "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "322788958299",
+    "channelId": "aryakuroha",
+    "title": "✦ first day in night city !!",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/b249233cf15bbaf9bdd7_aryakuroha_322788958299_1796771067//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2953298087",
+    "scheduledStartTime": "2026-12-08T23:04:36Z",
+    "startTime": "2026-12-08T23:04:36Z",
+    "platform": "twitch",
+    "ttl": "2026-12-15T23:04:36.000Z",
+    "streamerId": "arya_kuroha"
   },
   {
     "id": "322610614873",
