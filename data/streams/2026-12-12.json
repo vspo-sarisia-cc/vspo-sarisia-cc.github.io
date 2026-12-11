@@ -1,14 +1,25 @@
 [
   {
-    "id": "EV9RJr51tWs",
+    "id": "gAe6qP4jZqI",
     "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
     "title": "「アスノヨゾラ哨戒班」歌ってみた 胡桃のあ/夜乃くろむ/空澄セナ",
-    "thumbnail": "https://i.ytimg.com/vi/EV9RJr51tWs/mqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=EV9RJr51tWs",
+    "thumbnail": "https://i.ytimg.com/vi/gAe6qP4jZqI/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=gAe6qP4jZqI",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-12T12:00:00Z",
     "ttl": "2026-12-19T12:00:00.000Z",
     "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "HqGqvfvkTcA",
+    "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+    "title": "【#兎咲ミミ新衣装】今回はどんなのかな～【ぶいすぽ/兎咲ミミ】",
+    "thumbnail": "https://i.ytimg.com/vi/HqGqvfvkTcA/mqdefault.jpg?v=6b1bfe3e",
+    "url": "https://www.youtube.com/watch?v=HqGqvfvkTcA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-12T11:00:00Z",
+    "ttl": "2026-12-19T11:00:00.000Z",
+    "streamerId": "tosaki_mimi"
   },
   {
     "id": "NlGOoWQDc3Q",

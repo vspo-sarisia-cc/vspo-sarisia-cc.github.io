@@ -185,11 +185,12 @@
     "id": "v112kHIWybw",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【THE GAME AWARDS】Official Co-Stream Watchparty !【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/v112kHIWybw/mqdefault.jpg?v=6b160cd2",
+    "thumbnail": "https://i.ytimg.com/vi/v112kHIWybw/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=v112kHIWybw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-10T23:30:00Z",
     "startTime": "2026-12-10T23:31:07Z",
+    "endTime": "2026-12-11T04:51:52Z",
     "ttl": "2026-12-17T23:30:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -223,12 +224,12 @@
     "id": "322815274075",
     "channelId": "aryakuroha",
     "title": "[DROPS] ✦ official co-streamer !",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-10T23:30:52Z",
-    "startTime": "2026-12-10T23:30:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/93db1637ea677162fd99_aryakuroha_322815274075_1796945452//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2955144332",
+    "scheduledStartTime": "2026-12-10T23:31:00Z",
+    "startTime": "2026-12-10T23:31:00Z",
     "platform": "twitch",
-    "ttl": "2026-12-17T23:30:52.000Z",
+    "ttl": "2026-12-17T23:31:00.000Z",
     "streamerId": "arya_kuroha"
   }
 ]
