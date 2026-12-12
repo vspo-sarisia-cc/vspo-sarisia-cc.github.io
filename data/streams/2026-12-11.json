@@ -68,11 +68,12 @@
     "id": "OFg2K1jyje8",
     "channelId": "UCF_U2GCKHvDz52jWdizppIA",
     "title": "【絨毯を洗うゲーム】睡眠誘発チル掃除【空澄セナ/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/OFg2K1jyje8/mqdefault.jpg?v=6b1c0d6e",
+    "thumbnail": "https://i.ytimg.com/vi/OFg2K1jyje8/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=OFg2K1jyje8",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-11T14:55:00Z",
     "startTime": "2026-12-11T14:56:41Z",
+    "endTime": "2026-12-11T20:04:56Z",
     "ttl": "2026-12-18T14:55:00.000Z",
     "streamerId": "asumi_sena"
   },
@@ -80,11 +81,12 @@
     "id": "K_jL1UYzDGg",
     "channelId": "UCvUc0m317LWTTPZoBQV479A",
     "title": "【 Apex Legends 】ぶいすぽ１ニコイチのはなばなです あとボドカ【ぶいすぽっ！/橘ひなの】",
-    "thumbnail": "https://i.ytimg.com/vi/K_jL1UYzDGg/mqdefault.jpg?v=6b1bec73",
+    "thumbnail": "https://i.ytimg.com/vi/K_jL1UYzDGg/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=K_jL1UYzDGg",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-11T12:30:00Z",
     "startTime": "2026-12-11T12:35:24Z",
+    "endTime": "2026-12-11T16:34:47Z",
     "ttl": "2026-12-18T12:30:00.000Z",
     "streamerId": "tachibana_hinano"
   },
@@ -128,6 +130,19 @@
     "streamerId": "yakumo_beni"
   },
   {
+    "id": "uDv7l0PoT_M",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "コメント欄に突如現れたれんくんと対戦するエマ【ぶいすぽっ！/ 藍沢エマ/如月れん/スト6】",
+    "thumbnail": "https://i.ytimg.com/vi/uDv7l0PoT_M/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uDv7l0PoT_M",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-11T22:00:00Z",
+    "startTime": "2026-12-11T22:00:08Z",
+    "endTime": "2026-12-11T22:20:43Z",
+    "ttl": "2026-12-18T22:00:00.000Z",
+    "streamerId": "aizawa_ema"
+  },
+  {
     "id": "VOoieXi2x30",
     "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
     "title": "【スト6】ケン様げんきをください【ぶいすぽっ！/ 藍沢エマ】",
@@ -144,11 +159,12 @@
     "id": "T25bBibwYCU",
     "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
     "title": "【ペルソナ５ ザ・ロイヤル】#17 仲間は裏切っちゃダメ。ゼッタイ。　※ネタバレ注意【ぶいすぽ / 猫汰つな】",
-    "thumbnail": "https://i.ytimg.com/vi/T25bBibwYCU/mqdefault.jpg?v=6b1bef29",
+    "thumbnail": "https://i.ytimg.com/vi/T25bBibwYCU/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=T25bBibwYCU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-11T13:00:00Z",
     "startTime": "2026-12-11T13:05:42Z",
+    "endTime": "2026-12-11T16:34:36Z",
     "ttl": "2026-12-18T13:00:00.000Z",
     "streamerId": "nekota_tsuna"
   },
@@ -156,7 +172,7 @@
     "id": "7DjNTuY_axQ",
     "channelId": "UCzUNASdzI4PV5SlqtYwAkKQ",
     "title": "【 APEX 】頑張れ。人間は考える葦である。【 ぶいすぽっ！ / 小森めと 】",
-    "thumbnail": "https://i.ytimg.com/vi/7DjNTuY_axQ/mqdefault.jpg?v=6b1bb23e",
+    "thumbnail": "https://i.ytimg.com/vi/7DjNTuY_axQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=7DjNTuY_axQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-11T10:00:00Z",
@@ -205,14 +221,41 @@
     "streamerId": "tsumugi_kokage"
   },
   {
+    "id": "VG9HxXSTnD4",
+    "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
+    "title": "【ドラゴンクエストVII Reimagined】闘技場！メダル！アイテム集め！全クリ！ #17 【 ぶいすぽっ！ / 千燈ゆうひ 】",
+    "thumbnail": "https://i.ytimg.com/vi/VG9HxXSTnD4/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=VG9HxXSTnD4",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-11T18:40:00Z",
+    "startTime": "2026-12-11T18:42:59Z",
+    "endTime": "2026-12-11T21:12:55Z",
+    "ttl": "2026-12-18T18:40:00.000Z",
+    "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "S8OOWR5p-Gk",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【 APEX 】　プラチナ３にいこう！！！！！！！！ 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/S8OOWR5p-Gk/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=S8OOWR5p-Gk",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-11T22:00:00Z",
+    "startTime": "2026-12-11T21:56:11Z",
+    "endTime": "2026-12-12T02:34:21Z",
+    "ttl": "2026-12-18T22:00:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
     "id": "SwDth4ffePY",
     "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
     "title": "【 APEX 】　プラチナにもどりだい；；；；；；！！！！！！！！ 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-    "thumbnail": "https://i.ytimg.com/vi/SwDth4ffePY/mqdefault.jpg?v=6b1c084f",
+    "thumbnail": "https://i.ytimg.com/vi/SwDth4ffePY/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=SwDth4ffePY",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-11T14:45:00Z",
     "startTime": "2026-12-11T14:33:12Z",
+    "endTime": "2026-12-11T17:53:51Z",
     "ttl": "2026-12-18T14:45:00.000Z",
     "streamerId": "choya_hanabi"
   },
@@ -233,11 +276,12 @@
     "id": "KPSGDxOAlow",
     "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
     "title": "【ATTACK ON TITAN 3】SHINZOU WO SASAGEYO!!!!!【#VSPOEN #RikoSolari】",
-    "thumbnail": "https://i.ytimg.com/vi/KPSGDxOAlow/mqdefault.jpg?v=6b1b70dc",
+    "thumbnail": "https://i.ytimg.com/vi/KPSGDxOAlow/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=KPSGDxOAlow",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-11T13:00:00Z",
     "startTime": "2026-12-11T13:01:21Z",
+    "endTime": "2026-12-11T19:24:38Z",
     "ttl": "2026-12-18T13:00:00.000Z",
     "streamerId": "riko_solari"
   },
@@ -255,30 +299,6 @@
     "streamerId": "eris_suzukami"
   },
   {
-    "id": "316843538546",
-    "channelId": "akarindao",
-    "title": "まざーさんと森散策",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_akarindao-320x180.jpg",
-    "url": "https://www.twitch.tv/akarindao",
-    "scheduledStartTime": "2026-12-11T12:43:32Z",
-    "startTime": "2026-12-11T12:43:32Z",
-    "platform": "twitch",
-    "ttl": "2026-12-18T12:43:32.000Z",
-    "streamerId": "yumeno_akari"
-  },
-  {
-    "id": "316905621747",
-    "channelId": "ramuneshiranami",
-    "title": "えぺ w/へっさん ねすてぃーさん",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ramuneshiranami-320x180.jpg",
-    "url": "https://www.twitch.tv/ramuneshiranami",
-    "scheduledStartTime": "2026-12-11T11:49:23Z",
-    "startTime": "2026-12-11T11:49:23Z",
-    "platform": "twitch",
-    "ttl": "2026-12-18T11:49:23.000Z",
-    "streamerId": "shiranami_ramune"
-  },
-  {
     "id": "316842573810",
     "channelId": "ren_kisaragi__",
     "title": "Div.F第10節 ミラー＆インタビュー配信w/きゅぴ、ノリさん",
@@ -289,5 +309,29 @@
     "platform": "twitch",
     "ttl": "2026-12-18T09:40:52.000Z",
     "streamerId": "kisaragi_ren"
+  },
+  {
+    "id": "316905621747",
+    "channelId": "ramuneshiranami",
+    "title": "えぺ w/へっさん ねすてぃーさん",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d8072d09fad44461270d_ramuneshiranami_316905621747_1796989763//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2955547831",
+    "scheduledStartTime": "2026-12-11T11:49:29Z",
+    "startTime": "2026-12-11T11:49:29Z",
+    "platform": "twitch",
+    "ttl": "2026-12-18T11:49:29.000Z",
+    "streamerId": "shiranami_ramune"
+  },
+  {
+    "id": "316843538546",
+    "channelId": "akarindao",
+    "title": "まざーさんと森散策",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/8944548d458376215170_akarindao_316843538546_1796993012//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2955574725",
+    "scheduledStartTime": "2026-12-11T12:43:38Z",
+    "startTime": "2026-12-11T12:43:38Z",
+    "platform": "twitch",
+    "ttl": "2026-12-18T12:43:38.000Z",
+    "streamerId": "yumeno_akari"
   }
 ]
