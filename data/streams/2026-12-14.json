@@ -11,6 +11,30 @@
     "streamerId": "yakumo_beni"
   },
   {
+    "id": "Swo2QCFI5us",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "【スト6】sukosi【ぶいすぽっ！/ 藍沢エマ】",
+    "thumbnail": "https://i.ytimg.com/vi/Swo2QCFI5us/mqdefault.jpg?v=6b1f6a90",
+    "url": "https://www.youtube.com/watch?v=Swo2QCFI5us",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-14T04:05:00Z",
+    "startTime": "2026-12-14T04:06:06Z",
+    "ttl": "2026-12-21T04:05:00.000Z",
+    "streamerId": "aizawa_ema"
+  },
+  {
+    "id": "VpNZYQwGlmQ",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【GTA VI】CHAPTER 4 SHENANIGANS !! [PART 9]【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/VpNZYQwGlmQ/mqdefault.jpg?v=6b1f6059",
+    "url": "https://www.youtube.com/watch?v=VpNZYQwGlmQ",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-14T04:00:00Z",
+    "startTime": "2026-12-14T04:04:29Z",
+    "ttl": "2026-12-21T04:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "K9nEBolQOFc",
     "channelId": "UCKSpM183c85d5V2cW5qaUjA",
     "title": "【Teamfight Tactics】 prismatic tour ranked!! 🪩 【#VSPOEN #NarinMikure】",
@@ -18,6 +42,7 @@
     "url": "https://www.youtube.com/watch?v=K9nEBolQOFc",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-14T03:00:00Z",
+    "startTime": "2026-12-14T03:01:55Z",
     "ttl": "2026-12-21T03:00:00.000Z",
     "streamerId": "narin_mikure"
   },
