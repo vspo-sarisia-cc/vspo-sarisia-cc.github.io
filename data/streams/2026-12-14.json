@@ -117,6 +117,19 @@
     "streamerId": "yakumo_beni"
   },
   {
+    "id": "f56fueC-EXY",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "【VCR STORY1日目】憧れの方を前に独りで葛藤するエマ【ぶいすぽっ！/ 藍沢エマ】",
+    "thumbnail": "https://i.ytimg.com/vi/f56fueC-EXY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=f56fueC-EXY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-14T22:00:00Z",
+    "startTime": "2026-12-14T22:00:07Z",
+    "endTime": "2026-12-14T22:20:12Z",
+    "ttl": "2026-12-21T22:00:00.000Z",
+    "streamerId": "aizawa_ema"
+  },
+  {
     "id": "aLc0bvEUvZY",
     "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
     "title": "【VCR STORY】#2 おっ【ぶいすぽっ！/ 藍沢エマ】",
@@ -127,17 +140,6 @@
     "startTime": "2026-12-14T09:09:09Z",
     "endTime": "2026-12-14T18:03:56Z",
     "ttl": "2026-12-21T09:00:00.000Z",
-    "streamerId": "aizawa_ema"
-  },
-  {
-    "id": "f56fueC-EXY",
-    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
-    "title": "【VCR STORY1日目】憧れの方を前に独りで葛藤するエマ【ぶいすぽっ！/ 藍沢エマ】",
-    "thumbnail": "https://i.ytimg.com/vi/f56fueC-EXY/mqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=f56fueC-EXY",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-14T22:00:00Z",
-    "ttl": "2026-12-21T22:00:00.000Z",
     "streamerId": "aizawa_ema"
   },
   {
