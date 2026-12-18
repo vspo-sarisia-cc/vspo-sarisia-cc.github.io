@@ -81,11 +81,12 @@
     "id": "5HfeTxrpoX0",
     "channelId": "UCvUc0m317LWTTPZoBQV479A",
     "title": "【 VCR STORY 】 空の安全を守る！【ぶいすぽっ！/橘ひなの】",
-    "thumbnail": "https://i.ytimg.com/vi/5HfeTxrpoX0/mqdefault.jpg?v=6b24f67e",
+    "thumbnail": "https://i.ytimg.com/vi/5HfeTxrpoX0/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=5HfeTxrpoX0",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-18T09:15:00Z",
     "startTime": "2026-12-18T09:03:11Z",
+    "endTime": "2026-12-18T21:18:41Z",
     "ttl": "2026-12-25T09:15:00.000Z",
     "streamerId": "tachibana_hinano"
   },
@@ -127,6 +128,19 @@
     "endTime": "2026-12-18T18:02:40Z",
     "ttl": "2026-12-25T09:00:00.000Z",
     "streamerId": "kaminari_qpi"
+  },
+  {
+    "id": "VjT778jo7OE",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "赤ギャンSHENRIRメンバーの無双に驚愕するエマ【ぶいすぽっ！/ 藍沢エマ】",
+    "thumbnail": "https://i.ytimg.com/vi/VjT778jo7OE/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=VjT778jo7OE",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-18T22:00:00Z",
+    "startTime": "2026-12-18T22:00:07Z",
+    "endTime": "2026-12-18T22:23:24Z",
+    "ttl": "2026-12-25T22:00:00.000Z",
+    "streamerId": "aizawa_ema"
   },
   {
     "id": "uBqK0Go4hss",
@@ -197,11 +211,12 @@
     "id": "E6sms1oOqFs",
     "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
     "title": "【VCR STORY】もしもしポリスメン？ #6【ぶいすぽっ！ #銀城サイネ 】",
-    "thumbnail": "https://i.ytimg.com/vi/E6sms1oOqFs/mqdefault.jpg?v=6b24f5a2",
+    "thumbnail": "https://i.ytimg.com/vi/E6sms1oOqFs/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=E6sms1oOqFs",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-18T09:00:00Z",
     "startTime": "2026-12-18T09:02:22Z",
+    "endTime": "2026-12-18T21:18:24Z",
     "ttl": "2026-12-25T09:00:00.000Z",
     "streamerId": "ginjo_saine"
   },
