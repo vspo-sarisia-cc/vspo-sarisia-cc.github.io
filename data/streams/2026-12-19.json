@@ -3,7 +3,7 @@
     "id": "eKTBkkO_sqk",
     "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
     "title": "【VCR STORY】毎日ヘリ。【ぶいすぽ/花芽なずな】",
-    "thumbnail": "https://i.ytimg.com/vi/eKTBkkO_sqk/mqdefault.jpg?v=6b265a2f",
+    "thumbnail": "https://i.ytimg.com/vi/eKTBkkO_sqk/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=eKTBkkO_sqk",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T10:30:00Z",
@@ -137,6 +137,8 @@
     "url": "https://www.youtube.com/watch?v=wqlq76atMyU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T22:00:00Z",
+    "startTime": "2026-12-19T22:00:08Z",
+    "endTime": "2026-12-19T22:26:22Z",
     "ttl": "2026-12-26T22:00:00.000Z",
     "streamerId": "aizawa_ema"
   },
@@ -187,6 +189,7 @@
     "url": "https://www.youtube.com/watch?v=xr7SoYw1Q-4",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T23:00:00Z",
+    "startTime": "2026-12-19T23:00:43Z",
     "ttl": "2026-12-26T23:00:00.000Z",
     "streamerId": "komori_met"
   },
@@ -238,6 +241,7 @@
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T11:30:00Z",
     "startTime": "2026-12-19T11:30:38Z",
+    "endTime": "2026-12-19T23:29:40Z",
     "ttl": "2026-12-26T11:30:00.000Z",
     "streamerId": "ginjo_saine"
   },
@@ -255,6 +259,18 @@
     "streamerId": "tatsumaki_chise"
   },
   {
+    "id": "14_DcwDl2TU",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【APEX LEGENDS】unwashing solo time !!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/14_DcwDl2TU/mqdefault.jpg?v=6b24ce95",
+    "url": "https://www.youtube.com/watch?v=14_DcwDl2TU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-19T23:00:00Z",
+    "startTime": "2026-12-19T23:01:24Z",
+    "ttl": "2026-12-26T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "8F1gJM7PvAU",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【CYBERPUNK 2077】REVENGE FOR JACKIE ! [PART 3]【#VSPOEN #AryaKuroha】",
@@ -265,17 +281,6 @@
     "startTime": "2026-12-19T00:00:31Z",
     "endTime": "2026-12-19T02:05:00Z",
     "ttl": "2026-12-26T00:00:00.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
-    "id": "14_DcwDl2TU",
-    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
-    "title": "【APEX LEGENDS】unwashing solo time !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/14_DcwDl2TU/mqdefault.jpg?v=6b24ce95",
-    "url": "https://www.youtube.com/watch?v=14_DcwDl2TU",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-19T23:00:00Z",
-    "ttl": "2026-12-26T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
   {
@@ -290,6 +295,18 @@
     "endTime": "2026-11-19T15:37:54Z",
     "ttl": "2026-12-26T13:30:00.000Z",
     "streamerId": "eris_suzukami"
+  },
+  {
+    "id": "322939902427",
+    "channelId": "aryakuroha",
+    "title": "✦ solo shenanigans",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
+    "url": "https://www.twitch.tv/aryakuroha",
+    "scheduledStartTime": "2026-12-19T23:01:03Z",
+    "startTime": "2026-12-19T23:01:03Z",
+    "platform": "twitch",
+    "ttl": "2026-12-26T23:01:03.000Z",
+    "streamerId": "arya_kuroha"
   },
   {
     "id": "316866983025",
