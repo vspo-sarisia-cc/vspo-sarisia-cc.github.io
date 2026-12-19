@@ -62,14 +62,27 @@
     "streamerId": "tosaki_mimi"
   },
   {
+    "id": "nupbNZgkykU",
+    "channelId": "UCvUc0m317LWTTPZoBQV479A",
+    "title": "【 VCR STORY 】おそめ【ぶいすぽっ！/橘ひなの】",
+    "thumbnail": "https://i.ytimg.com/vi/nupbNZgkykU/mqdefault.jpg?v=6b268b38",
+    "url": "https://www.youtube.com/watch?v=nupbNZgkykU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-19T14:00:00Z",
+    "startTime": "2026-12-19T13:55:44Z",
+    "ttl": "2026-12-26T14:00:00.000Z",
+    "streamerId": "tachibana_hinano"
+  },
+  {
     "id": "8UTbVyc25ms",
     "channelId": "UCvUc0m317LWTTPZoBQV479A",
     "title": "【 Apex Legends 】#Peace祭 さくはなばなでいくぞ～イ【ぶいすぽっ！/橘ひなの】",
-    "thumbnail": "https://i.ytimg.com/vi/8UTbVyc25ms/mqdefault.jpg?v=6b2648e3",
+    "thumbnail": "https://i.ytimg.com/vi/8UTbVyc25ms/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=8UTbVyc25ms",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T09:15:00Z",
     "startTime": "2026-12-19T09:30:53Z",
+    "endTime": "2026-12-19T13:40:07Z",
     "ttl": "2026-12-26T09:15:00.000Z",
     "streamerId": "tachibana_hinano"
   },
@@ -77,12 +90,25 @@
     "id": "rn0kwWtQ-cQ",
     "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
     "title": "【APEX】peace祭参加させていただきます　day1 /さくさんもいるよ💙【ぶいすぽっ！/英リサ】",
-    "thumbnail": "https://i.ytimg.com/vi/rn0kwWtQ-cQ/mqdefault.jpg?v=6b264d2b",
+    "thumbnail": "https://i.ytimg.com/vi/rn0kwWtQ-cQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=rn0kwWtQ-cQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T09:30:00Z",
     "startTime": "2026-12-19T09:31:47Z",
+    "endTime": "2026-12-19T13:46:05Z",
     "ttl": "2026-12-26T09:30:00.000Z",
+    "streamerId": "hanabusa_lisa"
+  },
+  {
+    "id": "KgtR8rCmS8U",
+    "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+    "title": "【VCR STORY】アサルト追加されたって　# ６ 【ぶいすぽっ！/英リサ】",
+    "thumbnail": "https://i.ytimg.com/vi/KgtR8rCmS8U/mqdefault.jpg?v=6b268ae8",
+    "url": "https://www.youtube.com/watch?v=KgtR8rCmS8U",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-19T13:50:00Z",
+    "startTime": "2026-12-19T13:51:08Z",
+    "ttl": "2026-12-26T13:50:00.000Z",
     "streamerId": "hanabusa_lisa"
   },
   {
@@ -166,6 +192,7 @@
     "url": "https://www.youtube.com/watch?v=jjE9vfsXS9s",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T13:50:00Z",
+    "startTime": "2026-12-19T13:39:42Z",
     "ttl": "2026-12-26T13:50:00.000Z",
     "streamerId": "yano_kuromu"
   },
