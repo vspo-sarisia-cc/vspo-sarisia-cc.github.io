@@ -185,11 +185,12 @@
     "id": "xr7SoYw1Q-4",
     "channelId": "UCzUNASdzI4PV5SlqtYwAkKQ",
     "title": "【 ニチアサ 】いきなり冬やめて【 ぶいすぽっ！ / 小森めと 】",
-    "thumbnail": "https://i.ytimg.com/vi/xr7SoYw1Q-4/mqdefault.jpg?v=6b267d70",
+    "thumbnail": "https://i.ytimg.com/vi/xr7SoYw1Q-4/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=xr7SoYw1Q-4",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T23:00:00Z",
     "startTime": "2026-12-19T23:00:43Z",
+    "endTime": "2026-12-20T01:05:23Z",
     "ttl": "2026-12-26T23:00:00.000Z",
     "streamerId": "komori_met"
   },
@@ -236,7 +237,7 @@
     "id": "1aEm7I4lZfc",
     "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
     "title": "【VCR STORY】できることを増やしたい！ #7【ぶいすぽっ！ #銀城サイネ 】",
-    "thumbnail": "https://i.ytimg.com/vi/1aEm7I4lZfc/mqdefault.jpg?v=6b266587",
+    "thumbnail": "https://i.ytimg.com/vi/1aEm7I4lZfc/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=1aEm7I4lZfc",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T11:30:00Z",
@@ -262,11 +263,12 @@
     "id": "14_DcwDl2TU",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【APEX LEGENDS】unwashing solo time !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/14_DcwDl2TU/mqdefault.jpg?v=6b24ce95",
+    "thumbnail": "https://i.ytimg.com/vi/14_DcwDl2TU/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=14_DcwDl2TU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-19T23:00:00Z",
     "startTime": "2026-12-19T23:01:24Z",
+    "endTime": "2026-12-20T01:13:39Z",
     "ttl": "2026-12-26T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -297,18 +299,6 @@
     "streamerId": "eris_suzukami"
   },
   {
-    "id": "322939902427",
-    "channelId": "aryakuroha",
-    "title": "✦ solo shenanigans",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-19T23:01:03Z",
-    "startTime": "2026-12-19T23:01:03Z",
-    "platform": "twitch",
-    "ttl": "2026-12-26T23:01:03.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
     "id": "316866983025",
     "channelId": "ramuneshiranami",
     "title": "VCR#7→20時～peace祭Day1→VCR",
@@ -331,6 +321,18 @@
     "platform": "twitch",
     "ttl": "2026-12-26T11:42:51.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "322939902427",
+    "channelId": "aryakuroha",
+    "title": "✦ solo shenanigans",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/aac3eb5762b721971303_aryakuroha_322939902427_1797721263//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2963494948",
+    "scheduledStartTime": "2026-12-19T23:01:12Z",
+    "startTime": "2026-12-19T23:01:12Z",
+    "platform": "twitch",
+    "ttl": "2026-12-26T23:01:12.000Z",
+    "streamerId": "arya_kuroha"
   },
   {
     "id": "322801515610",
