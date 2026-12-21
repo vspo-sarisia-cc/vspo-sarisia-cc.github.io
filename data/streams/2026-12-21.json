@@ -55,11 +55,12 @@
     "id": "-J_kxsPzVQQ",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
     "title": "【DQM4】王様のギャグのせいでずっと日本が寒いよ※ネタバレ注意【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/-J_kxsPzVQQ/mqdefault.jpg?v=6b29305f",
+    "thumbnail": "https://i.ytimg.com/vi/-J_kxsPzVQQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=-J_kxsPzVQQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-21T14:30:00Z",
     "startTime": "2026-12-21T14:29:23Z",
+    "endTime": "2026-12-21T20:40:08Z",
     "ttl": "2026-12-28T14:30:00.000Z",
     "streamerId": "kaminari_qpi"
   },
@@ -93,11 +94,12 @@
     "id": "K-JZoN-iO94",
     "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
     "title": "世にも珍しい夜雑【ぶいすぽ / 猫汰つな】",
-    "thumbnail": "https://i.ytimg.com/vi/K-JZoN-iO94/mqdefault.jpg?v=6b293a60",
+    "thumbnail": "https://i.ytimg.com/vi/K-JZoN-iO94/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=K-JZoN-iO94",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-21T14:50:00Z",
     "startTime": "2026-12-21T14:53:38Z",
+    "endTime": "2026-12-21T17:52:25Z",
     "ttl": "2026-12-28T14:50:00.000Z",
     "streamerId": "nekota_tsuna"
   },
@@ -122,7 +124,20 @@
     "url": "https://www.youtube.com/watch?v=sj4Bd9XxMfM",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-21T23:00:00Z",
+    "startTime": "2026-12-21T23:00:31Z",
     "ttl": "2026-12-28T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
+    "id": "322803877977",
+    "channelId": "aryakuroha",
+    "title": "✦ Arya's Gingerbread Bakery ! | making & rating gingerbread cookies !",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
+    "url": "https://www.twitch.tv/aryakuroha",
+    "scheduledStartTime": "2026-12-21T23:00:07Z",
+    "startTime": "2026-12-21T23:00:07Z",
+    "platform": "twitch",
+    "ttl": "2026-12-28T23:00:07.000Z",
     "streamerId": "arya_kuroha"
   },
   {
