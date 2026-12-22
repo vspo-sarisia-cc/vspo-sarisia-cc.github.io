@@ -120,24 +120,13 @@
     "id": "sj4Bd9XxMfM",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【GINGERBREAD BAKERY】making & rating gingerbread wingmen !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/sj4Bd9XxMfM/mqdefault.jpg?v=6b2779d6",
+    "thumbnail": "https://i.ytimg.com/vi/sj4Bd9XxMfM/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=sj4Bd9XxMfM",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-21T23:00:00Z",
     "startTime": "2026-12-21T23:00:31Z",
+    "endTime": "2026-12-22T02:01:48Z",
     "ttl": "2026-12-28T23:00:00.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
-    "id": "322803877977",
-    "channelId": "aryakuroha",
-    "title": "✦ Arya's Gingerbread Bakery ! | making & rating gingerbread cookies !",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-21T23:00:07Z",
-    "startTime": "2026-12-21T23:00:07Z",
-    "platform": "twitch",
-    "ttl": "2026-12-28T23:00:07.000Z",
     "streamerId": "arya_kuroha"
   },
   {
@@ -187,5 +176,17 @@
     "platform": "twitch",
     "ttl": "2026-12-28T05:42:51.000Z",
     "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "322803877977",
+    "channelId": "aryakuroha",
+    "title": "✦ Arya's Gingerbread Bakery ! | making & rating gingerbread cookies !",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/397a7d2412c1c3667f6d_aryakuroha_322803877977_1797894007//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2965335848",
+    "scheduledStartTime": "2026-12-21T23:00:14Z",
+    "startTime": "2026-12-21T23:00:14Z",
+    "platform": "twitch",
+    "ttl": "2026-12-28T23:00:14.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
