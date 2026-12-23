@@ -1,5 +1,16 @@
 [
   {
+    "id": "5zAhJLzLGXk",
+    "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
+    "title": "【ELDEN RING】道を開けろ、エルデの王に成り行く者だ＃２【夢野あかり/ぶいすぽっ！】",
+    "thumbnail": "https://i.ytimg.com/vi/5zAhJLzLGXk/mqdefault.jpg?v=6b2c1157",
+    "url": "https://www.youtube.com/watch?v=5zAhJLzLGXk",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-24T10:00:00Z",
+    "ttl": "2026-12-31T10:00:00.000Z",
+    "streamerId": "yumeno_akari"
+  },
+  {
     "id": "aO0OBmUwMU4",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【GOLF WITH YOUR FRIENDS】jingle balls with wingmen !!【#VSPOEN #AryaKuroha】",
@@ -20,6 +31,17 @@
     "scheduledStartTime": "2026-12-24T01:00:00Z",
     "ttl": "2026-12-31T01:00:00.000Z",
     "streamerId": "jira_jisaki"
+  },
+  {
+    "id": "T00R1B2iPoc",
+    "channelId": "@erissuzukami",
+    "title": "【CLUTCH BEFORE CHRISTMAS】 lets make these gifts possible. 【 #VSPOEN #ErisSuzukami 】",
+    "thumbnail": "https://i.ytimg.com/vi/T00R1B2iPoc/mqdefault.jpg?v=6b2be444",
+    "url": "https://www.youtube.com/watch?v=T00R1B2iPoc",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-24T03:30:00Z",
+    "ttl": "2026-12-31T03:30:00.000Z",
+    "streamerId": "eris_suzukami"
   },
   {
     "id": "JN3EEzEO7i4",
