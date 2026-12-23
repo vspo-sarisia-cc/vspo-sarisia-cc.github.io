@@ -11,6 +11,18 @@
     "streamerId": "ichinose_uruha"
   },
   {
+    "id": "M442QissPDg",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 APEX 】15時まで！【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/M442QissPDg/mqdefault.jpg?v=6b2b490a",
+    "url": "https://www.youtube.com/watch?v=M442QissPDg",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-23T04:10:00Z",
+    "startTime": "2026-12-23T04:09:26Z",
+    "ttl": "2026-12-30T04:10:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
     "id": "Jq9InjInsjQ",
     "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
     "title": "〖 VCR STORY 〗 #7🎄うみんぐタクシー出勤ちゅう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
@@ -31,5 +43,16 @@
     "scheduledStartTime": "2026-12-23T20:00:00Z",
     "ttl": "2026-12-30T20:00:00.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "W3zfAQ6l70w",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【APEX LEGENDS】CLUTCH BEFORE CHRISTMAS | CAN I COMPLETE EVERY CHALLENGE ?!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/W3zfAQ6l70w/mqdefault.jpg?v=6b277ab8",
+    "url": "https://www.youtube.com/watch?v=W3zfAQ6l70w",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-23T22:30:00Z",
+    "ttl": "2026-12-30T22:30:00.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]

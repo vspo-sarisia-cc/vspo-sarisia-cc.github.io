@@ -250,11 +250,12 @@
     "id": "1mb6UmUwmMQ",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【NAUGHTY OR NICE】JUDGING YOUR MOST UNHINGED CONFESSIONS !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/1mb6UmUwmMQ/mqdefault.jpg?v=6b277a5a",
+    "thumbnail": "https://i.ytimg.com/vi/1mb6UmUwmMQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=1mb6UmUwmMQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-22T23:00:00Z",
     "startTime": "2026-12-22T23:00:33Z",
+    "endTime": "2026-12-23T02:40:27Z",
     "ttl": "2026-12-29T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -268,18 +269,6 @@
     "scheduledStartTime": "2026-12-22T22:00:00Z",
     "ttl": "2026-12-29T22:00:00.000Z",
     "streamerId": "riko_solari"
-  },
-  {
-    "id": "322819501529",
-    "channelId": "aryakuroha",
-    "title": "✦ NAUGHTY OR NICE COURTROOMS ! | exposing your confessions !",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-22T23:00:19Z",
-    "startTime": "2026-12-22T23:00:19Z",
-    "platform": "twitch",
-    "ttl": "2026-12-29T23:00:19.000Z",
-    "streamerId": "arya_kuroha"
   },
   {
     "id": "316956063987",
@@ -316,5 +305,17 @@
     "platform": "twitch",
     "ttl": "2026-12-29T12:21:01.000Z",
     "streamerId": "shiranami_ramune"
+  },
+  {
+    "id": "322819501529",
+    "channelId": "aryakuroha",
+    "title": "✦ NAUGHTY OR NICE COURTROOMS ! | exposing your confessions !",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/f52bd6e10122fc50fc01_aryakuroha_322819501529_1797980419//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2966253314",
+    "scheduledStartTime": "2026-12-22T23:00:27Z",
+    "startTime": "2026-12-22T23:00:27Z",
+    "platform": "twitch",
+    "ttl": "2026-12-29T23:00:27.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
