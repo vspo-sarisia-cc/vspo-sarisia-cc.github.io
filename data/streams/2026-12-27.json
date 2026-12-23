@@ -20,5 +20,16 @@
     "scheduledStartTime": "2026-12-27T03:00:00Z",
     "ttl": "2027-01-03T03:00:00.000Z",
     "streamerId": "narin_mikure"
+  },
+  {
+    "id": "cnrdF5JmdFs",
+    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
+    "title": "◤Wuthering Waves 3.3 pt. 3◢ ALEPH-1 CANT BE THIS CUTE.. | #JunoUmezono #VSPOEN",
+    "thumbnail": "https://i.ytimg.com/vi/cnrdF5JmdFs/mqdefault.jpg?v=6b2adb20",
+    "url": "https://www.youtube.com/watch?v=cnrdF5JmdFs",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-27T14:00:00Z",
+    "ttl": "2027-01-03T14:00:00.000Z",
+    "streamerId": "juno_umezono"
   }
 ]

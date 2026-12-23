@@ -29,11 +29,12 @@
     "id": "dZojeXZz1qw",
     "channelId": "UCF_U2GCKHvDz52jWdizppIA",
     "title": "【Alchemy Factory】寝れるチルな錬金術ゲーム【空澄セナ/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/dZojeXZz1qw/mqdefault.jpg?v=6b2a9e5a",
+    "thumbnail": "https://i.ytimg.com/vi/dZojeXZz1qw/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=dZojeXZz1qw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-22T16:00:00Z",
     "startTime": "2026-12-22T16:02:49Z",
+    "endTime": "2026-12-22T20:47:12Z",
     "ttl": "2026-12-29T16:00:00.000Z",
     "streamerId": "asumi_sena"
   },
@@ -80,11 +81,12 @@
     "id": "pQuHhYvLtNc",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
     "title": "【DQM4】・・また会えればいいじゃんね？お見合い配合編※ネタバレ禁止【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/pQuHhYvLtNc/mqdefault.jpg?v=6b2a99e5",
+    "thumbnail": "https://i.ytimg.com/vi/pQuHhYvLtNc/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=pQuHhYvLtNc",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-22T16:00:00Z",
     "startTime": "2026-12-22T16:00:39Z",
+    "endTime": "2026-12-22T20:40:40Z",
     "ttl": "2026-12-29T16:00:00.000Z",
     "streamerId": "kaminari_qpi"
   },
@@ -157,12 +159,26 @@
     "id": "uRNTVDfDkoQ",
     "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
     "title": "【ELDEN RING】戦いが始まる＃１【夢野あかり/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/uRNTVDfDkoQ/mqdefault.jpg?v=6b2a3cad",
+    "thumbnail": "https://i.ytimg.com/vi/uRNTVDfDkoQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=uRNTVDfDkoQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-22T10:00:00Z",
     "startTime": "2026-12-22T10:00:02Z",
+    "endTime": "2026-12-22T21:55:29Z",
     "ttl": "2026-12-29T10:00:00.000Z",
+    "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "iTbh_NLH_e4",
+    "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
+    "title": "【ELDEN RING】戦いが始まる＃２【夢野あかり/ぶいすぽっ！】",
+    "thumbnail": "https://i.ytimg.com/vi/iTbh_NLH_e4/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=iTbh_NLH_e4",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-22T21:55:00Z",
+    "startTime": "2026-12-22T21:57:00Z",
+    "endTime": "2026-12-22T22:08:18Z",
+    "ttl": "2026-12-29T21:55:00.000Z",
     "streamerId": "yumeno_akari"
   },
   {
@@ -192,6 +208,19 @@
     "streamerId": "sendo_yuuhi"
   },
   {
+    "id": "sfTD-WIeoSk",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【朝活雑談】　健康計画！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/sfTD-WIeoSk/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=sfTD-WIeoSk",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-22T22:30:00Z",
+    "startTime": "2026-12-22T22:30:00Z",
+    "endTime": "2026-12-22T23:51:59Z",
+    "ttl": "2026-12-29T22:30:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
     "id": "6EBeg7IYLCI",
     "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
     "title": "◤ VALORANT ◢　こかげ先輩主催！先輩方と飲酒しながらカスタムさせていただく！   ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
@@ -208,7 +237,7 @@
     "id": "ND-AsYYZt9E",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【ZATSUDAN】 I'm back from Japan, let's catch up!! 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/ND-AsYYZt9E/mqdefault.jpg?v=6b2a3534",
+    "thumbnail": "https://i.ytimg.com/vi/ND-AsYYZt9E/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=ND-AsYYZt9E",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-22T16:00:00Z",
@@ -225,6 +254,7 @@
     "url": "https://www.youtube.com/watch?v=1mb6UmUwmMQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-22T23:00:00Z",
+    "startTime": "2026-12-22T23:00:33Z",
     "ttl": "2026-12-29T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -238,6 +268,18 @@
     "scheduledStartTime": "2026-12-22T22:00:00Z",
     "ttl": "2026-12-29T22:00:00.000Z",
     "streamerId": "riko_solari"
+  },
+  {
+    "id": "322819501529",
+    "channelId": "aryakuroha",
+    "title": "✦ NAUGHTY OR NICE COURTROOMS ! | exposing your confessions !",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
+    "url": "https://www.twitch.tv/aryakuroha",
+    "scheduledStartTime": "2026-12-22T23:00:19Z",
+    "startTime": "2026-12-22T23:00:19Z",
+    "platform": "twitch",
+    "ttl": "2026-12-29T23:00:19.000Z",
+    "streamerId": "arya_kuroha"
   },
   {
     "id": "316956063987",
