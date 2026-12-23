@@ -195,14 +195,27 @@
     "streamerId": "sendo_yuuhi"
   },
   {
+    "id": "CT3zrsVL5iU",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【朝活雑談】　今日も少しおはようタイム！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/CT3zrsVL5iU/mqdefault.jpg?v=6b2c42a6",
+    "url": "https://www.youtube.com/watch?v=CT3zrsVL5iU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-23T22:30:00Z",
+    "startTime": "2026-12-23T22:30:17Z",
+    "ttl": "2026-12-30T22:30:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
     "id": "J4kygGfWkJc",
     "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
     "title": "【VCR STORY】開けろ!!!!!!!!!!!（クソデカボイス）#9【ぶいすぽっ！ #銀城サイネ 】",
-    "thumbnail": "https://i.ytimg.com/vi/J4kygGfWkJc/mqdefault.jpg?v=6b2b8cbb",
+    "thumbnail": "https://i.ytimg.com/vi/J4kygGfWkJc/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=J4kygGfWkJc",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-23T09:15:00Z",
     "startTime": "2026-12-23T09:14:25Z",
+    "endTime": "2026-12-23T21:14:38Z",
     "ttl": "2026-12-30T09:15:00.000Z",
     "streamerId": "ginjo_saine"
   },
@@ -223,10 +236,12 @@
     "id": "k4pZNgjBcU0",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Clutch Before Christmas - Mission: Gift Impossible】 Santa's Special Ops 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/k4pZNgjBcU0/mqdefault.jpg?v=6b2a3b23",
+    "thumbnail": "https://i.ytimg.com/vi/k4pZNgjBcU0/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=k4pZNgjBcU0",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-23T20:00:00Z",
+    "startTime": "2026-12-23T20:01:23Z",
+    "endTime": "2026-12-23T22:31:37Z",
     "ttl": "2026-12-30T20:00:00.000Z",
     "streamerId": "remia_aotsuki"
   },
@@ -238,19 +253,32 @@
     "url": "https://www.youtube.com/watch?v=W3zfAQ6l70w",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-23T22:30:00Z",
+    "startTime": "2026-12-23T22:30:11Z",
     "ttl": "2026-12-30T22:30:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
+    "id": "322833276889",
+    "channelId": "aryakuroha",
+    "title": "✦ CLUTCH BEFORE CHRISTMAS ! can i complete every challenge in time ?!",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
+    "url": "https://www.twitch.tv/aryakuroha",
+    "scheduledStartTime": "2026-12-23T22:29:50Z",
+    "startTime": "2026-12-23T22:29:50Z",
+    "platform": "twitch",
+    "ttl": "2026-12-30T22:29:50.000Z",
     "streamerId": "arya_kuroha"
   },
   {
     "id": "316961074547",
     "channelId": "ren_kisaragi__",
     "title": "構築考えながらカフェ#8",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren_kisaragi__-320x180.jpg",
-    "url": "https://www.twitch.tv/ren_kisaragi__",
-    "scheduledStartTime": "2026-12-23T14:09:45Z",
-    "startTime": "2026-12-23T14:09:45Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a87c76e5ffbd7adc598f_ren_kisaragi___316961074547_1798034985//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2966763863",
+    "scheduledStartTime": "2026-12-23T14:09:50Z",
+    "startTime": "2026-12-23T14:09:50Z",
     "platform": "twitch",
-    "ttl": "2026-12-30T14:09:45.000Z",
+    "ttl": "2026-12-30T14:09:50.000Z",
     "streamerId": "kisaragi_ren"
   },
   {
@@ -300,5 +328,17 @@
     "platform": "twitch",
     "ttl": "2026-12-30T09:10:13.000Z",
     "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "316343256401",
+    "channelId": "remiaaotsuki",
+    "title": "【Clutch Before Christmas - Mission: Gift Impossible】 Santa's Special Ops",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/0dc772772f90c007663f_remiaaotsuki_316343256401_1798056251//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2967033654",
+    "scheduledStartTime": "2026-12-23T20:04:20Z",
+    "startTime": "2026-12-23T20:04:20Z",
+    "platform": "twitch",
+    "ttl": "2026-12-30T20:04:20.000Z",
+    "streamerId": "remia_aotsuki"
   }
 ]
