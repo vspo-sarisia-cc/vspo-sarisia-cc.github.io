@@ -3,11 +3,12 @@
     "id": "AyLLGYiAK3g",
     "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
     "title": "【VCR STORY】急いで帰ってきたんだよ【ぶいすぽ/花芽なずな】",
-    "thumbnail": "https://i.ytimg.com/vi/AyLLGYiAK3g/mqdefault.jpg?v=6b2d2995",
+    "thumbnail": "https://i.ytimg.com/vi/AyLLGYiAK3g/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=AyLLGYiAK3g",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T14:20:00Z",
     "startTime": "2026-12-24T14:21:44Z",
+    "endTime": "2026-12-24T21:08:33Z",
     "ttl": "2026-12-31T14:20:00.000Z",
     "streamerId": "kaga_nazuna"
   },
@@ -103,6 +104,19 @@
     "streamerId": "yakumo_beni"
   },
   {
+    "id": "PT9c4bVnh5k",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "【VCR STORY9日目】赤ギャンSHENRIRメンバーたちに励まされるエマ【ぶいすぽっ！/ 藍沢エマ】#VCRSTORY #SHENRIR",
+    "thumbnail": "https://i.ytimg.com/vi/PT9c4bVnh5k/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=PT9c4bVnh5k",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-24T22:00:00Z",
+    "startTime": "2026-12-24T22:00:11Z",
+    "endTime": "2026-12-24T22:26:23Z",
+    "ttl": "2026-12-31T22:00:00.000Z",
+    "streamerId": "aizawa_ema"
+  },
+  {
     "id": "g_kbZ1zmtZo",
     "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
     "title": "【VCR STORY】#10 いい子にお仕事してプレゼントもらうぞ！🎄🎁【ぶいすぽっ！/ 藍沢エマ】",
@@ -113,17 +127,6 @@
     "startTime": "2026-12-24T09:38:03Z",
     "endTime": "2026-12-24T18:03:22Z",
     "ttl": "2026-12-31T09:30:00.000Z",
-    "streamerId": "aizawa_ema"
-  },
-  {
-    "id": "PT9c4bVnh5k",
-    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
-    "title": "【VCR STORY9日目】赤ギャンSHENRIRメンバーたちに励まされるエマ【ぶいすぽっ！/ 藍沢エマ】#VCRSTORY #SHENRIR",
-    "thumbnail": "https://i.ytimg.com/vi/PT9c4bVnh5k/mqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=PT9c4bVnh5k",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-24T22:00:00Z",
-    "ttl": "2026-12-31T22:00:00.000Z",
     "streamerId": "aizawa_ema"
   },
   {
@@ -182,11 +185,12 @@
     "id": "5zAhJLzLGXk",
     "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
     "title": "【ELDEN RING】道を開けろ、エルデの王に成り行く者だ＃２【夢野あかり/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/5zAhJLzLGXk/mqdefault.jpg?v=6b2c1157",
+    "thumbnail": "https://i.ytimg.com/vi/5zAhJLzLGXk/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=5zAhJLzLGXk",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T10:00:00Z",
     "startTime": "2026-12-24T10:00:39Z",
+    "endTime": "2026-12-24T21:44:57Z",
     "ttl": "2026-12-31T10:00:00.000Z",
     "streamerId": "yumeno_akari"
   },
@@ -230,14 +234,26 @@
     "streamerId": "tsumugi_kokage"
   },
   {
+    "id": "oz7uCJi-J98",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【朝活雑談】　メリークリスマス！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/oz7uCJi-J98/mqdefault.jpg?v=6b2da5e1",
+    "url": "https://www.youtube.com/watch?v=oz7uCJi-J98",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-24T23:30:00Z",
+    "ttl": "2026-12-31T23:30:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
     "id": "qzLfAxZltgs",
     "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
-    "title": "【VCR STORY】先輩宅から帰宅いたしました #10【ぶいすぽっ！ #銀城サイネ 】",
-    "thumbnail": "https://i.ytimg.com/vi/qzLfAxZltgs/mqdefault.jpg?v=6b2d2caa",
+    "title": "【VCR STORY】先輩宅から帰宅いたしました #10 → 二次会LoL【ぶいすぽっ！ #銀城サイネ 】",
+    "thumbnail": "https://i.ytimg.com/vi/qzLfAxZltgs/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=qzLfAxZltgs",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T14:30:00Z",
     "startTime": "2026-12-24T14:33:52Z",
+    "endTime": "2026-12-24T21:05:30Z",
     "ttl": "2026-12-31T14:30:00.000Z",
     "streamerId": "ginjo_saine"
   },
@@ -245,7 +261,7 @@
     "id": "nAOIROAa5o8",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2 part 2】  Ho ho ho! 🎅 It's Xmas Eve Premier Gaming!! 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/nAOIROAa5o8/mqdefault.jpg?v=6b2d3ec8",
+    "thumbnail": "https://i.ytimg.com/vi/nAOIROAa5o8/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=nAOIROAa5o8",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T15:50:00Z",
@@ -275,6 +291,7 @@
     "url": "https://www.youtube.com/watch?v=aO0OBmUwMU4",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T23:00:00Z",
+    "startTime": "2026-12-24T23:01:04Z",
     "ttl": "2026-12-31T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -318,15 +335,27 @@
     "streamerId": "juno_umezono"
   },
   {
+    "id": "322887124826",
+    "channelId": "aryakuroha",
+    "title": "✦ jingle balls with wingmen ?!",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
+    "url": "https://www.twitch.tv/aryakuroha",
+    "scheduledStartTime": "2026-12-24T23:00:27Z",
+    "startTime": "2026-12-24T23:00:27Z",
+    "platform": "twitch",
+    "ttl": "2026-12-31T23:00:27.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "316888843249",
     "channelId": "ren_kisaragi__",
     "title": "のんびりカフェやる#9の前にちょっとやる",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren_kisaragi__-320x180.jpg",
-    "url": "https://www.twitch.tv/ren_kisaragi__",
-    "scheduledStartTime": "2026-12-24T08:43:21Z",
-    "startTime": "2026-12-24T08:43:21Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/345266a4d89995bba438_ren_kisaragi___316888843249_1798101801//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2967531313",
+    "scheduledStartTime": "2026-12-24T08:43:27Z",
+    "startTime": "2026-12-24T08:43:27Z",
     "platform": "twitch",
-    "ttl": "2026-12-31T08:43:21.000Z",
+    "ttl": "2026-12-31T08:43:27.000Z",
     "streamerId": "kisaragi_ren"
   },
   {
