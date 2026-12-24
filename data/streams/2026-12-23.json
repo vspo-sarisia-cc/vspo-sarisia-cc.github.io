@@ -198,11 +198,12 @@
     "id": "CT3zrsVL5iU",
     "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
     "title": "【朝活雑談】　今日も少しおはようタイム！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-    "thumbnail": "https://i.ytimg.com/vi/CT3zrsVL5iU/mqdefault.jpg?v=6b2c42a6",
+    "thumbnail": "https://i.ytimg.com/vi/CT3zrsVL5iU/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=CT3zrsVL5iU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-23T22:30:00Z",
     "startTime": "2026-12-23T22:30:17Z",
+    "endTime": "2026-12-24T00:04:56Z",
     "ttl": "2026-12-30T22:30:00.000Z",
     "streamerId": "choya_hanabi"
   },
@@ -249,24 +250,13 @@
     "id": "W3zfAQ6l70w",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【APEX LEGENDS】CLUTCH BEFORE CHRISTMAS | CAN I COMPLETE EVERY CHALLENGE ?!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/W3zfAQ6l70w/mqdefault.jpg?v=6b277ab8",
+    "thumbnail": "https://i.ytimg.com/vi/W3zfAQ6l70w/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=W3zfAQ6l70w",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-23T22:30:00Z",
     "startTime": "2026-12-23T22:30:11Z",
+    "endTime": "2026-12-24T01:32:36Z",
     "ttl": "2026-12-30T22:30:00.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
-    "id": "322833276889",
-    "channelId": "aryakuroha",
-    "title": "✦ CLUTCH BEFORE CHRISTMAS ! can i complete every challenge in time ?!",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-23T22:29:50Z",
-    "startTime": "2026-12-23T22:29:50Z",
-    "platform": "twitch",
-    "ttl": "2026-12-30T22:29:50.000Z",
     "streamerId": "arya_kuroha"
   },
   {
@@ -340,5 +330,17 @@
     "platform": "twitch",
     "ttl": "2026-12-30T20:04:20.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "322833276889",
+    "channelId": "aryakuroha",
+    "title": "✦ CLUTCH BEFORE CHRISTMAS ! can i complete every challenge in time ?!",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/7c061381448fcf169121_aryakuroha_322833276889_1798064990//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2967153022",
+    "scheduledStartTime": "2026-12-23T22:29:59Z",
+    "startTime": "2026-12-23T22:29:59Z",
+    "platform": "twitch",
+    "ttl": "2026-12-30T22:29:59.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]

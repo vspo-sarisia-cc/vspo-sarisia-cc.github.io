@@ -29,19 +29,21 @@
     "url": "https://www.youtube.com/watch?v=gMNmeX-7EDg",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T01:00:00Z",
+    "startTime": "2026-12-24T01:31:26Z",
+    "endTime": "2026-12-24T04:00:29Z",
     "ttl": "2026-12-31T01:00:00.000Z",
     "streamerId": "jira_jisaki"
   },
   {
-    "id": "T00R1B2iPoc",
-    "channelId": "@erissuzukami",
-    "title": "【CLUTCH BEFORE CHRISTMAS】 lets make these gifts possible. 【 #VSPOEN #ErisSuzukami 】",
-    "thumbnail": "https://i.ytimg.com/vi/T00R1B2iPoc/mqdefault.jpg?v=6b2be444",
-    "url": "https://www.youtube.com/watch?v=T00R1B2iPoc",
+    "id": "mJVx357vfIA",
+    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
+    "title": "【VCR STORY】ガチで緊張どうしよう？！？！I'M SO NERVOUS AAAAAA【#VSPOEN #RikoSolari】",
+    "thumbnail": "https://i.ytimg.com/vi/mJVx357vfIA/mqdefault.jpg?v=6b2c8de5",
+    "url": "https://www.youtube.com/watch?v=mJVx357vfIA",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-24T03:30:00Z",
-    "ttl": "2026-12-31T03:30:00.000Z",
-    "streamerId": "eris_suzukami"
+    "scheduledStartTime": "2026-12-24T09:00:00Z",
+    "ttl": "2026-12-31T09:00:00.000Z",
+    "streamerId": "riko_solari"
   },
   {
     "id": "JN3EEzEO7i4",
@@ -50,8 +52,9 @@
     "thumbnail": "https://i.ytimg.com/vi/JN3EEzEO7i4/mqdefault.jpg?v=6b2ad08e",
     "url": "https://www.youtube.com/watch?v=JN3EEzEO7i4",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-24T06:00:00Z",
-    "ttl": "2026-12-31T06:00:00.000Z",
+    "scheduledStartTime": "2026-12-24T04:00:00Z",
+    "startTime": "2026-12-24T04:00:37Z",
+    "ttl": "2026-12-31T04:00:00.000Z",
     "streamerId": "juno_umezono"
   },
   {
