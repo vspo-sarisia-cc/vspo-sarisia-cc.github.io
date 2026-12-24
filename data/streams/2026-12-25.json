@@ -1,5 +1,27 @@
 [
   {
+    "id": "oKvnesRBdGY",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "???",
+    "thumbnail": "https://i.ytimg.com/vi/oKvnesRBdGY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=oKvnesRBdGY",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-25T08:45:00Z",
+    "ttl": "2027-01-01T08:45:00.000Z",
+    "streamerId": "aizawa_ema"
+  },
+  {
+    "id": "DVW01r2hYV0",
+    "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
+    "title": "【Counter-Strike 2】  MERRY CHRISTMAS! SANTA PLS GIVE ME FREELO 🎅 【#VSPOEN #RemiaAotsuki】",
+    "thumbnail": "https://i.ytimg.com/vi/DVW01r2hYV0/mqdefault.jpg?v=6b2d60dc",
+    "url": "https://www.youtube.com/watch?v=DVW01r2hYV0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-25T15:00:00Z",
+    "ttl": "2027-01-01T15:00:00.000Z",
+    "streamerId": "remia_aotsuki"
+  },
+  {
     "id": "oeUUvvQhwyo",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【HEAR ME OUT】you wanna kiss WHO under the mistletoe ?!【#VSPOEN #AryaKuroha】",
@@ -9,5 +31,16 @@
     "scheduledStartTime": "2026-12-25T23:00:00Z",
     "ttl": "2027-01-01T23:00:00.000Z",
     "streamerId": "arya_kuroha"
+  },
+  {
+    "id": "k4s3zGxYW6s",
+    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
+    "title": "【VCR STORY】メリクリ！！メカニックたのしい！！Merry Christmas~!!【#VSPOEN #RikoSolari】",
+    "thumbnail": "https://i.ytimg.com/vi/k4s3zGxYW6s/mqdefault.jpg?v=6b2d54f0",
+    "url": "https://www.youtube.com/watch?v=k4s3zGxYW6s",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-25T12:00:00Z",
+    "ttl": "2027-01-01T12:00:00.000Z",
+    "streamerId": "riko_solari"
   }
 ]
