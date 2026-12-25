@@ -1,5 +1,16 @@
 [
   {
+    "id": "KeSkvDzCOss",
+    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
+    "title": "【歌枠】24,25日楽しめなかった人類に向けて🎄アーカイブメン限【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/KeSkvDzCOss/mqdefault.jpg?v=6b2e486f",
+    "url": "https://www.youtube.com/watch?v=KeSkvDzCOss",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T06:30:00Z",
+    "ttl": "2027-01-02T06:30:00.000Z",
+    "streamerId": "kaminari_qpi"
+  },
+  {
     "id": "oUI80XiCEDw",
     "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
     "title": "【ELDEN RING】敗北？ ぼくはその言葉の意味を知りません＃３【夢野あかり/ぶいすぽっ！】",
@@ -9,6 +20,17 @@
     "scheduledStartTime": "2026-12-26T08:00:00Z",
     "ttl": "2027-01-02T08:00:00.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "oeUUvvQhwyo",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【HEAR ME OUT】you wanna kiss WHO under the mistletoe ?!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/oeUUvvQhwyo/mqdefault.jpg?v=6b277c1c",
+    "url": "https://www.youtube.com/watch?v=oeUUvvQhwyo",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T23:00:00Z",
+    "ttl": "2027-01-02T23:00:00.000Z",
+    "streamerId": "arya_kuroha"
   },
   {
     "id": "TtaVSWhGAEk",

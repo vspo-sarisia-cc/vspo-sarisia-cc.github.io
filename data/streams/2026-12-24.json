@@ -260,6 +260,19 @@
     "streamerId": "ginjo_saine"
   },
   {
+    "id": "9HIRDS20vK8",
+    "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
+    "title": "【Counter-Strike 2】  Ho ho ho! 🎅 It's Xmas Eve Premier Gaming!! 【#VSPOEN #RemiaAotsuki】",
+    "thumbnail": "https://i.ytimg.com/vi/9HIRDS20vK8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=9HIRDS20vK8",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-24T15:00:00Z",
+    "startTime": "2026-12-24T14:59:28Z",
+    "endTime": "2026-12-24T15:42:10Z",
+    "ttl": "2026-12-31T15:00:00.000Z",
+    "streamerId": "remia_aotsuki"
+  },
+  {
     "id": "nAOIROAa5o8",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2 part 2】  Ho ho ho! 🎅 It's Xmas Eve Premier Gaming!! 【#VSPOEN #RemiaAotsuki】",
@@ -273,23 +286,10 @@
     "streamerId": "remia_aotsuki"
   },
   {
-    "id": "9HIRDS20vK8",
-    "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
-    "title": "【Counter-Strike 2】  Ho ho ho! 🎅 It's Xmas Eve Premier Gaming!! 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/9HIRDS20vK8/mqdefault.jpg?v=6b2d1f3a",
-    "url": "https://www.youtube.com/watch?v=9HIRDS20vK8",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-24T15:00:00Z",
-    "startTime": "2026-12-24T14:59:28Z",
-    "endTime": "2026-12-24T15:42:10Z",
-    "ttl": "2026-12-31T15:00:00.000Z",
-    "streamerId": "remia_aotsuki"
-  },
-  {
     "id": "aO0OBmUwMU4",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【GOLF WITH YOUR FRIENDS】jingle balls with wingmen !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/aO0OBmUwMU4/mqdefault.jpg?v=6b277b6f",
+    "thumbnail": "https://i.ytimg.com/vi/aO0OBmUwMU4/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=aO0OBmUwMU4",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T23:00:00Z",
