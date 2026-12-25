@@ -237,10 +237,12 @@
     "id": "oz7uCJi-J98",
     "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
     "title": "【朝活雑談】　メリークリスマス！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-    "thumbnail": "https://i.ytimg.com/vi/oz7uCJi-J98/mqdefault.jpg?v=6b2da5e1",
+    "thumbnail": "https://i.ytimg.com/vi/oz7uCJi-J98/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=oz7uCJi-J98",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T23:30:00Z",
+    "startTime": "2026-12-24T23:30:05Z",
+    "endTime": "2026-12-25T00:53:48Z",
     "ttl": "2026-12-31T23:30:00.000Z",
     "streamerId": "choya_hanabi"
   },
@@ -292,6 +294,7 @@
     "platform": "youtube",
     "scheduledStartTime": "2026-12-24T23:00:00Z",
     "startTime": "2026-12-24T23:01:04Z",
+    "endTime": "2026-12-25T01:46:41Z",
     "ttl": "2026-12-31T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -333,18 +336,6 @@
     "endTime": "2026-12-24T07:39:13Z",
     "ttl": "2026-12-31T04:00:00.000Z",
     "streamerId": "juno_umezono"
-  },
-  {
-    "id": "322887124826",
-    "channelId": "aryakuroha",
-    "title": "✦ jingle balls with wingmen ?!",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-24T23:00:27Z",
-    "startTime": "2026-12-24T23:00:27Z",
-    "platform": "twitch",
-    "ttl": "2026-12-31T23:00:27.000Z",
-    "streamerId": "arya_kuroha"
   },
   {
     "id": "316888843249",
@@ -405,5 +396,17 @@
     "platform": "twitch",
     "ttl": "2026-12-31T14:59:29.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "322887124826",
+    "channelId": "aryakuroha",
+    "title": "✦ jingle balls with wingmen ?!",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/67230fc42a82b16ef4c0_aryakuroha_322887124826_1798153227//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2968032350",
+    "scheduledStartTime": "2026-12-24T23:00:34Z",
+    "startTime": "2026-12-24T23:00:34Z",
+    "platform": "twitch",
+    "ttl": "2026-12-31T23:00:34.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
