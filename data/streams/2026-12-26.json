@@ -104,18 +104,6 @@
     "streamerId": "hanabusa_lisa"
   },
   {
-    "id": "gdtn3BOrZBA",
-    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
-    "title": "【EscapeFromTARKOV】酔っぱっぴシーズン2w/釈迦s,ぎるる,ととみっくす【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/gdtn3BOrZBA/mqdefault.jpg?v=6b3002e5",
-    "url": "https://www.youtube.com/watch?v=gdtn3BOrZBA",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-26T18:15:00Z",
-    "startTime": "2026-12-26T18:13:42Z",
-    "ttl": "2027-01-02T18:15:00.000Z",
-    "streamerId": "kaminari_qpi"
-  },
-  {
     "id": "tvhD8JSCIbs",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
     "title": "【VCR STORY】今日はスロット行k・・・・・【ぶいすぽっ！/神成きゅぴ】",
@@ -126,6 +114,18 @@
     "startTime": "2026-12-26T09:01:45Z",
     "endTime": "2026-12-26T18:03:20Z",
     "ttl": "2027-01-02T09:00:00.000Z",
+    "streamerId": "kaminari_qpi"
+  },
+  {
+    "id": "gdtn3BOrZBA",
+    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
+    "title": "【EscapeFromTARKOV】酔っぱっぴシーズン2w/釈迦s,ぎるる,ととみっくす【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/gdtn3BOrZBA/mqdefault.jpg?v=6b3002e5",
+    "url": "https://www.youtube.com/watch?v=gdtn3BOrZBA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T18:15:00Z",
+    "startTime": "2026-12-26T18:13:42Z",
+    "ttl": "2027-01-02T18:15:00.000Z",
     "streamerId": "kaminari_qpi"
   },
   {
@@ -188,6 +188,7 @@
     "url": "https://www.youtube.com/watch?v=8pchctyisow",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T23:00:00Z",
+    "startTime": "2026-12-26T23:00:27Z",
     "ttl": "2027-01-02T23:00:00.000Z",
     "streamerId": "komori_met"
   },
