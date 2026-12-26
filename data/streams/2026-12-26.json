@@ -13,6 +13,19 @@
     "streamerId": "kaga_sumire"
   },
   {
+    "id": "FSivboexvLA",
+    "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
+    "title": "【VCR STORY】こなだくぅん。【ぶいすぽ/花芽なずな】",
+    "thumbnail": "https://i.ytimg.com/vi/FSivboexvLA/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=FSivboexvLA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T11:50:00Z",
+    "startTime": "2026-12-26T11:55:06Z",
+    "endTime": "2026-12-26T14:52:21Z",
+    "ttl": "2027-01-02T11:50:00.000Z",
+    "streamerId": "kaga_nazuna"
+  },
+  {
     "id": "9pqsoqlcWp4",
     "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
     "title": "【VCR STORY】大型を！！！するんだよ！！！！！！【ぶいすぽ/一ノ瀬うるは】",
@@ -20,8 +33,21 @@
     "url": "https://www.youtube.com/watch?v=9pqsoqlcWp4",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T09:15:00Z",
+    "startTime": "2026-12-26T09:08:30Z",
     "ttl": "2027-01-02T09:15:00.000Z",
     "streamerId": "ichinose_uruha"
+  },
+  {
+    "id": "jbLAwVq2Dfc",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 夜ふかし雑談 】#100 今週もおつかれさまでした🎶【ぶいすぽっ！胡桃のあ】",
+    "thumbnail": "https://i.ytimg.com/vi/jbLAwVq2Dfc/mqdefault.jpg?v=6b2fbd68",
+    "url": "https://www.youtube.com/watch?v=jbLAwVq2Dfc",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T14:00:00Z",
+    "startTime": "2026-12-26T14:02:38Z",
+    "ttl": "2027-01-02T14:00:00.000Z",
+    "streamerId": "kurumi_noah"
   },
   {
     "id": "YVol7MGsWXU",
@@ -44,8 +70,33 @@
     "url": "https://www.youtube.com/watch?v=qFh9Ysq4VIs",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "startTime": "2026-12-26T08:59:58Z",
     "ttl": "2027-01-02T09:00:00.000Z",
     "streamerId": "tosaki_mimi"
+  },
+  {
+    "id": "ZSr6VcJ7h_Y",
+    "channelId": "UCvUc0m317LWTTPZoBQV479A",
+    "title": "【 VCR STORY 】 今日も頑張るぞ🚁【ぶいすぽっ！/橘ひなの】",
+    "thumbnail": "https://i.ytimg.com/vi/ZSr6VcJ7h_Y/mqdefault.jpg?v=6b2f8528",
+    "url": "https://www.youtube.com/watch?v=ZSr6VcJ7h_Y",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:15:00Z",
+    "startTime": "2026-12-26T09:28:11Z",
+    "ttl": "2027-01-02T09:15:00.000Z",
+    "streamerId": "tachibana_hinano"
+  },
+  {
+    "id": "pso-AqaS-wg",
+    "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+    "title": "【VCR STORY】いっぱい銃うつ　# １２【ぶいすぽっ！/英リサ】",
+    "thumbnail": "https://i.ytimg.com/vi/pso-AqaS-wg/mqdefault.jpg?v=6b2f88cc",
+    "url": "https://www.youtube.com/watch?v=pso-AqaS-wg",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:30:00Z",
+    "startTime": "2026-12-26T09:30:05Z",
+    "ttl": "2027-01-02T09:30:00.000Z",
+    "streamerId": "hanabusa_lisa"
   },
   {
     "id": "tvhD8JSCIbs",
@@ -55,6 +106,7 @@
     "url": "https://www.youtube.com/watch?v=tvhD8JSCIbs",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "startTime": "2026-12-26T09:01:45Z",
     "ttl": "2027-01-02T09:00:00.000Z",
     "streamerId": "kaminari_qpi"
   },
@@ -62,7 +114,7 @@
     "id": "KeSkvDzCOss",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
     "title": "【歌枠】24,25日楽しめなかった人類に向けて🎄アーカイブメン限【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/KeSkvDzCOss/mqdefault.jpg?v=6b2ecea6",
+    "thumbnail": "https://i.ytimg.com/vi/KeSkvDzCOss/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=KeSkvDzCOss",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T07:00:00Z",
@@ -72,6 +124,18 @@
     "streamerId": "kaminari_qpi"
   },
   {
+    "id": "xIuJC75-ZYg",
+    "channelId": "UCjXBuHmWkieBApgBhDuJMMQ",
+    "title": "【スト６】ちょこっとやりまつ【ぶいすぽ/八雲べに】",
+    "thumbnail": "https://i.ytimg.com/vi/xIuJC75-ZYg/mqdefault.jpg?v=6b2fc4d5",
+    "url": "https://www.youtube.com/watch?v=xIuJC75-ZYg",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T14:00:00Z",
+    "startTime": "2026-12-26T13:59:31Z",
+    "ttl": "2027-01-02T14:00:00.000Z",
+    "streamerId": "yakumo_beni"
+  },
+  {
     "id": "vwnyFWHNOhE",
     "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
     "title": "【VCR STORY】#12 残すは船【ぶいすぽっ！/ 藍沢エマ】",
@@ -79,31 +143,83 @@
     "url": "https://www.youtube.com/watch?v=vwnyFWHNOhE",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "startTime": "2026-12-26T09:16:22Z",
     "ttl": "2027-01-02T09:00:00.000Z",
     "streamerId": "aizawa_ema"
+  },
+  {
+    "id": "wJLsryZkhg0",
+    "channelId": "UCD5W21JqNMv_tV9nfjvF9sw",
+    "title": "【 VCR STORY 】終盤ですねえ【 ぶいすぽっ！/紫宮るな 】",
+    "thumbnail": "https://i.ytimg.com/vi/wJLsryZkhg0/mqdefault.jpg?v=6b2f83e9",
+    "url": "https://www.youtube.com/watch?v=wJLsryZkhg0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:05:00Z",
+    "startTime": "2026-12-26T09:11:10Z",
+    "ttl": "2027-01-02T09:05:00.000Z",
+    "streamerId": "shinomiya_runa"
   },
   {
     "id": "oUI80XiCEDw",
     "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
     "title": "【ELDEN RING】敗北？ ぼくはその言葉の意味を知りません＃３【夢野あかり/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/oUI80XiCEDw/mqdefault.jpg?v=6b2dba0f",
+    "thumbnail": "https://i.ytimg.com/vi/oUI80XiCEDw/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=oUI80XiCEDw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T03:00:00Z",
     "startTime": "2026-12-26T02:59:52Z",
+    "endTime": "2026-12-26T14:50:20Z",
     "ttl": "2027-01-02T03:00:00.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "F3R46uNMNwg",
+    "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
+    "title": "〖 VCR STORY 〗 #10🎄働くんだにょ、ただひたすらに。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+    "thumbnail": "https://i.ytimg.com/vi/F3R46uNMNwg/mqdefault.jpg?v=6b2ee472",
+    "url": "https://www.youtube.com/watch?v=F3R46uNMNwg",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T12:00:00Z",
+    "startTime": "2026-12-26T11:59:06Z",
+    "ttl": "2027-01-02T12:00:00.000Z",
+    "streamerId": "yano_kuromu"
   },
   {
     "id": "NCWaGGo0pos",
     "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
     "title": "【今夜のつむおは何を食う】今夜も美味しいご飯を決めるぞお～🥄 #１６【ぶいすぽっ！ / 紡木こかげ】",
-    "thumbnail": "https://i.ytimg.com/vi/NCWaGGo0pos/mqdefault.jpg?v=6b2f6ff0",
+    "thumbnail": "https://i.ytimg.com/vi/NCWaGGo0pos/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=NCWaGGo0pos",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "startTime": "2026-12-26T09:04:23Z",
+    "endTime": "2026-12-26T10:16:26Z",
     "ttl": "2027-01-02T09:00:00.000Z",
     "streamerId": "tsumugi_kokage"
+  },
+  {
+    "id": "E-Kqr2zMP5U",
+    "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
+    "title": "【VCR STORY】くしゃみが多くてすみません【 ぶいすぽっ！ / 千燈ゆうひ 】",
+    "thumbnail": "https://i.ytimg.com/vi/E-Kqr2zMP5U/mqdefault.jpg?v=6b2f9d60",
+    "url": "https://www.youtube.com/watch?v=E-Kqr2zMP5U",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T11:00:00Z",
+    "startTime": "2026-12-26T11:03:31Z",
+    "ttl": "2027-01-02T11:00:00.000Z",
+    "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "hkHEkt3BsAw",
+    "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+    "title": "◤ 雑談 ◢  今年ラストのお絵描き雑談！終わらせる！  ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+    "thumbnail": "https://i.ytimg.com/vi/hkHEkt3BsAw/mqdefault.jpg?v=6b2f9789",
+    "url": "https://www.youtube.com/watch?v=hkHEkt3BsAw",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T12:00:00Z",
+    "startTime": "2026-12-26T12:00:55Z",
+    "ttl": "2027-01-02T12:00:00.000Z",
+    "streamerId": "tatsumaki_chise"
   },
   {
     "id": "oeUUvvQhwyo",
@@ -124,6 +240,7 @@
     "url": "https://www.youtube.com/watch?v=7bUUkk6bdak",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T12:00:00Z",
+    "startTime": "2026-12-26T12:01:21Z",
     "ttl": "2027-01-02T12:00:00.000Z",
     "streamerId": "riko_solari"
   },
@@ -131,12 +248,37 @@
     "id": "TtaVSWhGAEk",
     "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
     "title": "◤Silver Palace◢ NEW HOT GACHA GAME | #JunoUmezono #VSPOEN",
-    "thumbnail": "https://i.ytimg.com/vi/TtaVSWhGAEk/mqdefault.jpg?v=6b2ad612",
+    "thumbnail": "https://i.ytimg.com/vi/TtaVSWhGAEk/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=TtaVSWhGAEk",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T04:30:00Z",
     "startTime": "2026-12-26T04:31:08Z",
+    "endTime": "2026-12-26T10:09:50Z",
     "ttl": "2027-01-02T04:30:00.000Z",
     "streamerId": "juno_umezono"
+  },
+  {
+    "id": "316897960945",
+    "channelId": "ren_kisaragi__",
+    "title": "忘年会あるらしいよ#11",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren_kisaragi__-320x180.jpg",
+    "url": "https://www.twitch.tv/ren_kisaragi__",
+    "scheduledStartTime": "2026-12-26T09:07:30Z",
+    "startTime": "2026-12-26T09:07:30Z",
+    "platform": "twitch",
+    "ttl": "2027-01-02T09:07:30.000Z",
+    "streamerId": "kisaragi_ren"
+  },
+  {
+    "id": "316909789554",
+    "channelId": "ramuneshiranami",
+    "title": "VCR#12  大型リベンジか。。？",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ramuneshiranami-320x180.jpg",
+    "url": "https://www.twitch.tv/ramuneshiranami",
+    "scheduledStartTime": "2026-12-26T10:21:04Z",
+    "startTime": "2026-12-26T10:21:04Z",
+    "platform": "twitch",
+    "ttl": "2027-01-02T10:21:04.000Z",
+    "streamerId": "shiranami_ramune"
   }
 ]
