@@ -3,12 +3,60 @@
     "id": "68ZMW22r7C8",
     "channelId": "UCyLGcqYs7RsBb3L0SJfzGYA",
     "title": "【コアラマットレス】私んちコアラマットレスだけど、来る？【ぶいすぽっ！/花芽すみれ】",
-    "thumbnail": "https://i.ytimg.com/vi/68ZMW22r7C8/mqdefault.jpg?v=6b284f43",
+    "thumbnail": "https://i.ytimg.com/vi/68ZMW22r7C8/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=68ZMW22r7C8",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T04:00:00Z",
+    "startTime": "2026-12-26T04:01:16Z",
+    "endTime": "2026-12-26T05:12:04Z",
     "ttl": "2027-01-02T04:00:00.000Z",
     "streamerId": "kaga_sumire"
+  },
+  {
+    "id": "9pqsoqlcWp4",
+    "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
+    "title": "【VCR STORY】大型を！！！するんだよ！！！！！！【ぶいすぽ/一ノ瀬うるは】",
+    "thumbnail": "https://i.ytimg.com/vi/9pqsoqlcWp4/mqdefault.jpg?v=6b2f7916",
+    "url": "https://www.youtube.com/watch?v=9pqsoqlcWp4",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:15:00Z",
+    "ttl": "2027-01-02T09:15:00.000Z",
+    "streamerId": "ichinose_uruha"
+  },
+  {
+    "id": "YVol7MGsWXU",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 APEX 】ダイヤ３にいけるんか？【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/YVol7MGsWXU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=YVol7MGsWXU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T03:45:00Z",
+    "startTime": "2026-12-26T03:47:34Z",
+    "endTime": "2026-12-26T06:46:47Z",
+    "ttl": "2027-01-02T03:45:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "qFh9Ysq4VIs",
+    "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+    "title": "【VCR STORY】#12  大型どんどんやっていこう【ぶいすぽ/兎咲ミミ】",
+    "thumbnail": "https://i.ytimg.com/vi/qFh9Ysq4VIs/mqdefault.jpg?v=6b2f80bb",
+    "url": "https://www.youtube.com/watch?v=qFh9Ysq4VIs",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "ttl": "2027-01-02T09:00:00.000Z",
+    "streamerId": "tosaki_mimi"
+  },
+  {
+    "id": "tvhD8JSCIbs",
+    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
+    "title": "【VCR STORY】今日はスロット行k・・・・・【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/tvhD8JSCIbs/mqdefault.jpg?v=6b2f80cd",
+    "url": "https://www.youtube.com/watch?v=tvhD8JSCIbs",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "ttl": "2027-01-02T09:00:00.000Z",
+    "streamerId": "kaminari_qpi"
   },
   {
     "id": "KeSkvDzCOss",
@@ -17,9 +65,22 @@
     "thumbnail": "https://i.ytimg.com/vi/KeSkvDzCOss/mqdefault.jpg?v=6b2ecea6",
     "url": "https://www.youtube.com/watch?v=KeSkvDzCOss",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-26T06:30:00Z",
-    "ttl": "2027-01-02T06:30:00.000Z",
+    "scheduledStartTime": "2026-12-26T07:00:00Z",
+    "startTime": "2026-12-26T07:02:28Z",
+    "endTime": "2026-12-26T08:51:41Z",
+    "ttl": "2027-01-02T07:00:00.000Z",
     "streamerId": "kaminari_qpi"
+  },
+  {
+    "id": "vwnyFWHNOhE",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "【VCR STORY】#12 残すは船【ぶいすぽっ！/ 藍沢エマ】",
+    "thumbnail": "https://i.ytimg.com/vi/vwnyFWHNOhE/mqdefault.jpg?v=6b2f79f2",
+    "url": "https://www.youtube.com/watch?v=vwnyFWHNOhE",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "ttl": "2027-01-02T09:00:00.000Z",
+    "streamerId": "aizawa_ema"
   },
   {
     "id": "oUI80XiCEDw",
@@ -29,8 +90,20 @@
     "url": "https://www.youtube.com/watch?v=oUI80XiCEDw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T03:00:00Z",
+    "startTime": "2026-12-26T02:59:52Z",
     "ttl": "2027-01-02T03:00:00.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "NCWaGGo0pos",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【今夜のつむおは何を食う】今夜も美味しいご飯を決めるぞお～🥄 #１６【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/NCWaGGo0pos/mqdefault.jpg?v=6b2f6ff0",
+    "url": "https://www.youtube.com/watch?v=NCWaGGo0pos",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T09:00:00Z",
+    "ttl": "2027-01-02T09:00:00.000Z",
+    "streamerId": "tsumugi_kokage"
   },
   {
     "id": "oeUUvvQhwyo",
@@ -61,8 +134,9 @@
     "thumbnail": "https://i.ytimg.com/vi/TtaVSWhGAEk/mqdefault.jpg?v=6b2ad612",
     "url": "https://www.youtube.com/watch?v=TtaVSWhGAEk",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-26T04:00:00Z",
-    "ttl": "2027-01-02T04:00:00.000Z",
+    "scheduledStartTime": "2026-12-26T04:30:00Z",
+    "startTime": "2026-12-26T04:31:08Z",
+    "ttl": "2027-01-02T04:30:00.000Z",
     "streamerId": "juno_umezono"
   }
 ]
