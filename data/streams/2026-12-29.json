@@ -9,5 +9,27 @@
     "scheduledStartTime": "2026-12-29T03:00:00Z",
     "ttl": "2027-01-05T03:00:00.000Z",
     "streamerId": "narin_mikure"
+  },
+  {
+    "id": "fyny9gLqkCc",
+    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
+    "title": "◤R.E.P.O→DEADLOCK?◢ HOW DO YOU PLAY THIS GAME ? | #JunoUmezono #VSPOEN",
+    "thumbnail": "https://i.ytimg.com/vi/fyny9gLqkCc/mqdefault.jpg?v=6b30b784",
+    "url": "https://www.youtube.com/watch?v=fyny9gLqkCc",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T10:00:00Z",
+    "ttl": "2027-01-05T10:00:00.000Z",
+    "streamerId": "juno_umezono"
+  },
+  {
+    "id": "HelpNsscCLU",
+    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
+    "title": "◤Silver Palace◢ IF HOT WHY EVIL ? | #JunoUmezono #VSPOEN",
+    "thumbnail": "https://i.ytimg.com/vi/HelpNsscCLU/mqdefault.jpg?v=6b30b7f4",
+    "url": "https://www.youtube.com/watch?v=HelpNsscCLU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T04:00:00Z",
+    "ttl": "2027-01-05T04:00:00.000Z",
+    "streamerId": "juno_umezono"
   }
 ]

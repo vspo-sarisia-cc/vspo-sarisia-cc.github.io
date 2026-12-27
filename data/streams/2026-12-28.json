@@ -1,5 +1,16 @@
 [
   {
+    "id": "x_GgxpgiXQk",
+    "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+    "title": "◤  ぶいすぽっ！ローソンキャンペーン ◢　明日からのキャンペーンを詳しく紹介します！   ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+    "thumbnail": "https://i.ytimg.com/vi/x_GgxpgiXQk/mqdefault.jpg?v=6b281406",
+    "url": "https://www.youtube.com/watch?v=x_GgxpgiXQk",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T10:00:00Z",
+    "ttl": "2027-01-04T10:00:00.000Z",
+    "streamerId": "tatsumaki_chise"
+  },
+  {
     "id": "wlEXvbbCPFg",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【4.0 #RemiaNewOutfit】 Ohoho～ Your lady has arrived, peasants! 【#VspoEN #RemiaAotsuki】",
@@ -9,5 +20,27 @@
     "scheduledStartTime": "2026-12-28T15:00:00Z",
     "ttl": "2027-01-04T15:00:00.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "0i51fk-vFPw",
+    "channelId": "@erissuzukami",
+    "title": "【雑談 / zatsudan】 post japan chat :3 【#VSPOEN #ErisSuzukami】",
+    "thumbnail": "https://i.ytimg.com/vi/0i51fk-vFPw/mqdefault.jpg?v=6b2dd72b",
+    "url": "https://www.youtube.com/watch?v=0i51fk-vFPw",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T06:00:00Z",
+    "ttl": "2027-01-04T06:00:00.000Z",
+    "streamerId": "eris_suzukami"
+  },
+  {
+    "id": "vbRNsOJuKVA",
+    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
+    "title": "◤Apex Legends◢ will this VOD make it ? | #JunoUmezono #VSPOEN",
+    "thumbnail": "https://i.ytimg.com/vi/vbRNsOJuKVA/mqdefault.jpg?v=6b30b1f7",
+    "url": "https://www.youtube.com/watch?v=vbRNsOJuKVA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T13:00:00Z",
+    "ttl": "2027-01-04T13:00:00.000Z",
+    "streamerId": "juno_umezono"
   }
 ]
