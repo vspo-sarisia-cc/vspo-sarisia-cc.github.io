@@ -104,6 +104,19 @@
     "streamerId": "hanabusa_lisa"
   },
   {
+    "id": "gdtn3BOrZBA",
+    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
+    "title": "【EscapeFromTARKOV】酔っぱっぴシーズン2w/釈迦s,ぎるる,ととみっくす【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/gdtn3BOrZBA/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=gdtn3BOrZBA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-26T18:15:00Z",
+    "startTime": "2026-12-26T18:13:42Z",
+    "endTime": "2026-12-27T00:34:56Z",
+    "ttl": "2027-01-02T18:15:00.000Z",
+    "streamerId": "kaminari_qpi"
+  },
+  {
     "id": "tvhD8JSCIbs",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
     "title": "【VCR STORY】今日はスロット行k・・・・・【ぶいすぽっ！/神成きゅぴ】",
@@ -114,31 +127,6 @@
     "startTime": "2026-12-26T09:01:45Z",
     "endTime": "2026-12-26T18:03:20Z",
     "ttl": "2027-01-02T09:00:00.000Z",
-    "streamerId": "kaminari_qpi"
-  },
-  {
-    "id": "gdtn3BOrZBA",
-    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
-    "title": "【EscapeFromTARKOV】酔っぱっぴシーズン2w/釈迦s,ぎるる,ととみっくす【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/gdtn3BOrZBA/mqdefault.jpg?v=6b3002e5",
-    "url": "https://www.youtube.com/watch?v=gdtn3BOrZBA",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-26T18:15:00Z",
-    "startTime": "2026-12-26T18:13:42Z",
-    "ttl": "2027-01-02T18:15:00.000Z",
-    "streamerId": "kaminari_qpi"
-  },
-  {
-    "id": "KeSkvDzCOss",
-    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
-    "title": "【歌枠】24,25日楽しめなかった人類に向けて🎄アーカイブメン限【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/KeSkvDzCOss/mqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=KeSkvDzCOss",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-26T07:00:00Z",
-    "startTime": "2026-12-26T07:02:28Z",
-    "endTime": "2026-12-26T08:51:41Z",
-    "ttl": "2027-01-02T07:00:00.000Z",
     "streamerId": "kaminari_qpi"
   },
   {
@@ -184,11 +172,12 @@
     "id": "8pchctyisow",
     "channelId": "UCzUNASdzI4PV5SlqtYwAkKQ",
     "title": "【 ニチアサ 】年末とは【 ぶいすぽっ！ / 小森めと 】",
-    "thumbnail": "https://i.ytimg.com/vi/8pchctyisow/mqdefault.jpg?v=6b2ff6af",
+    "thumbnail": "https://i.ytimg.com/vi/8pchctyisow/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=8pchctyisow",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-26T23:00:00Z",
     "startTime": "2026-12-26T23:00:27Z",
+    "endTime": "2026-12-27T01:10:54Z",
     "ttl": "2027-01-02T23:00:00.000Z",
     "streamerId": "komori_met"
   },
@@ -256,17 +245,6 @@
     "endTime": "2026-12-26T19:03:54Z",
     "ttl": "2027-01-02T12:00:00.000Z",
     "streamerId": "tatsumaki_chise"
-  },
-  {
-    "id": "oeUUvvQhwyo",
-    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
-    "title": "【HEAR ME OUT】you wanna kiss WHO under the mistletoe ?!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/oeUUvvQhwyo/mqdefault.jpg?v=6b277c1c",
-    "url": "https://www.youtube.com/watch?v=oeUUvvQhwyo",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-26T23:00:00Z",
-    "ttl": "2027-01-02T23:00:00.000Z",
-    "streamerId": "arya_kuroha"
   },
   {
     "id": "7bUUkk6bdak",

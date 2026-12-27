@@ -22,6 +22,19 @@
     "streamerId": "yumeno_akari"
   },
   {
+    "id": "oeUUvvQhwyo",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【HEAR ME OUT】you wanna kiss WHO under the mistletoe ?!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/oeUUvvQhwyo/mqdefault.jpg?v=6b277c1c",
+    "url": "https://www.youtube.com/watch?v=oeUUvvQhwyo",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-27T00:00:00Z",
+    "startTime": "2026-12-27T00:02:01Z",
+    "endTime": "2026-12-27T02:09:29Z",
+    "ttl": "2027-01-03T00:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "r8Cc8dVTRI8",
     "channelId": "UCKSpM183c85d5V2cW5qaUjA",
     "title": "【Zatsudan 雑談】 tadaimaaaa am back from japan!! 【#VSPOEN #NarinMikure】",
@@ -75,5 +88,17 @@
     "scheduledStartTime": "2026-12-27T14:00:00Z",
     "ttl": "2027-01-03T14:00:00.000Z",
     "streamerId": "juno_umezono"
+  },
+  {
+    "id": "323034955099",
+    "channelId": "aryakuroha",
+    "title": "✦ UNDER THE MISTLETOE | hear me outs !",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/4a45e4a4c362b025b23b_aryakuroha_323034955099_1798329702//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2969772607",
+    "scheduledStartTime": "2026-12-27T00:01:51Z",
+    "startTime": "2026-12-27T00:01:51Z",
+    "platform": "twitch",
+    "ttl": "2027-01-03T00:01:51.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
