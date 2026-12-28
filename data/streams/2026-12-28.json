@@ -1,5 +1,65 @@
 [
   {
+    "id": "oKnLi7k37GE",
+    "channelId": "UCjXBuHmWkieBApgBhDuJMMQ",
+    "title": "【第四回ラジオ】✨清楚三姉妹と秘密のシャンデリア✨ #ひみシャン【ぶいすぽ/八雲べに】",
+    "thumbnail": "https://i.ytimg.com/vi/oKnLi7k37GE/mqdefault.jpg?v=6b3208f9",
+    "url": "https://www.youtube.com/watch?v=oKnLi7k37GE",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T11:00:00Z",
+    "ttl": "2027-01-04T11:00:00.000Z",
+    "streamerId": "yakumo_beni"
+  },
+  {
+    "id": "p91nK7PbpiA",
+    "channelId": "UCjXBuHmWkieBApgBhDuJMMQ",
+    "title": "【スト６】お仕事までやる【ぶいすぽ/八雲べに】",
+    "thumbnail": "https://i.ytimg.com/vi/p91nK7PbpiA/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=p91nK7PbpiA",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T05:00:00Z",
+    "startTime": "2026-12-28T05:02:23Z",
+    "endTime": "2026-12-28T06:31:20Z",
+    "ttl": "2027-01-04T05:00:00.000Z",
+    "streamerId": "yakumo_beni"
+  },
+  {
+    "id": "f2mDj-hG8p4",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【VALORANT】年末もソロコンペ【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/f2mDj-hG8p4/mqdefault.jpg?v=6b31e4b6",
+    "url": "https://www.youtube.com/watch?v=f2mDj-hG8p4",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T04:45:00Z",
+    "startTime": "2026-12-28T04:53:59Z",
+    "ttl": "2027-01-04T04:45:00.000Z",
+    "streamerId": "tsumugi_kokage"
+  },
+  {
+    "id": "IgmC33V-vyo",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【Pokémon Champions】いろは先生にコーチングしてもらいます！感謝感謝感謝すぎ【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/IgmC33V-vyo/mqdefault.jpg?v=6b31e9bd",
+    "url": "https://www.youtube.com/watch?v=IgmC33V-vyo",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T12:00:00Z",
+    "ttl": "2027-01-04T12:00:00.000Z",
+    "streamerId": "tsumugi_kokage"
+  },
+  {
+    "id": "iOs4rNA_0go",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【DOPAGAKI FINAL FLASH】　ドパは２０２６年に置いていこう！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/iOs4rNA_0go/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=iOs4rNA_0go",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T02:30:00Z",
+    "startTime": "2026-12-28T02:31:04Z",
+    "endTime": "2026-12-28T04:31:06Z",
+    "ttl": "2027-01-04T02:30:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
     "id": "x_GgxpgiXQk",
     "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
     "title": "◤  ぶいすぽっ！ローソンキャンペーン ◢　明日からのキャンペーンを詳しく紹介します！   ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
@@ -22,6 +82,17 @@
     "streamerId": "remia_aotsuki"
   },
   {
+    "id": "Aw5dWCyKk_0",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【APEX LEGENDS】getting back into ranked !!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/Aw5dWCyKk_0/mqdefault.jpg?v=6b31ad48",
+    "url": "https://www.youtube.com/watch?v=Aw5dWCyKk_0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-28T22:00:00Z",
+    "ttl": "2027-01-04T22:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "lZMxHYl1bgE",
     "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
     "title": "【VCR STORY】パチスロを見つけた... I've discovered pachinko...【#VSPOEN #RikoSolari】",
@@ -40,6 +111,7 @@
     "url": "https://www.youtube.com/watch?v=0i51fk-vFPw",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-28T06:00:00Z",
+    "startTime": "2026-12-28T05:59:50Z",
     "ttl": "2027-01-04T06:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
@@ -50,8 +122,8 @@
     "thumbnail": "https://i.ytimg.com/vi/vbRNsOJuKVA/mqdefault.jpg?v=6b3119b5",
     "url": "https://www.youtube.com/watch?v=vbRNsOJuKVA",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-28T13:00:00Z",
-    "ttl": "2027-01-04T13:00:00.000Z",
+    "scheduledStartTime": "2026-12-28T12:00:00Z",
+    "ttl": "2027-01-04T12:00:00.000Z",
     "streamerId": "juno_umezono"
   }
 ]
