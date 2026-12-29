@@ -42,7 +42,7 @@
     "id": "SLqwe0R6moM",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
     "title": "【EscapeFromTARKOV】3時間睡眠完了w/釈迦s,ぎるる,ととさん【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/SLqwe0R6moM/mqdefault.jpg?v=6b32a59b",
+    "thumbnail": "https://i.ytimg.com/vi/SLqwe0R6moM/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=SLqwe0R6moM",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-28T18:10:00Z",
@@ -211,11 +211,12 @@
     "id": "Aw5dWCyKk_0",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【APEX LEGENDS】getting back into ranked !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/Aw5dWCyKk_0/mqdefault.jpg?v=6b31ad48",
+    "thumbnail": "https://i.ytimg.com/vi/Aw5dWCyKk_0/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=Aw5dWCyKk_0",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-28T22:00:00Z",
     "startTime": "2026-12-28T22:01:04Z",
+    "endTime": "2026-12-29T05:58:02Z",
     "ttl": "2027-01-04T22:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -259,18 +260,6 @@
     "streamerId": "juno_umezono"
   },
   {
-    "id": "323066084059",
-    "channelId": "aryakuroha",
-    "title": "✦ washed player solo ranks",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-28T22:00:58Z",
-    "startTime": "2026-12-28T22:00:58Z",
-    "platform": "twitch",
-    "ttl": "2027-01-04T22:00:58.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
     "id": "316920250098",
     "channelId": "ren_kisaragi__",
     "title": "あ#13",
@@ -305,5 +294,17 @@
     "platform": "twitch",
     "ttl": "2027-01-04T15:01:01.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "323066084059",
+    "channelId": "aryakuroha",
+    "title": "✦ washed player solo ranks",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/6d0c3df0b89406a0eea2_aryakuroha_323066084059_1798495258//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2971575223",
+    "scheduledStartTime": "2026-12-28T22:01:07Z",
+    "startTime": "2026-12-28T22:01:07Z",
+    "platform": "twitch",
+    "ttl": "2027-01-04T22:01:07.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]

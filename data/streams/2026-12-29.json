@@ -3,13 +3,62 @@
     "id": "C-FNM1Jvfok",
     "channelId": "UCyLGcqYs7RsBb3L0SJfzGYA",
     "title": "朝日を浴びよっ【ぶいすぽっ！/花芽すみれ】",
-    "thumbnail": "https://i.ytimg.com/vi/C-FNM1Jvfok/mqdefault.jpg?v=6b32fa3d",
+    "thumbnail": "https://i.ytimg.com/vi/C-FNM1Jvfok/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=C-FNM1Jvfok",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T00:30:00Z",
     "startTime": "2026-12-29T00:39:24Z",
+    "endTime": "2026-12-29T03:13:06Z",
     "ttl": "2027-01-05T00:30:00.000Z",
     "streamerId": "kaga_sumire"
+  },
+  {
+    "id": "JeGvbtyi87g",
+    "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
+    "title": "【 魔法少女ノ魔女裁判 】#14 うちに帰らせていただきます【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/JeGvbtyi87g/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=JeGvbtyi87g",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T05:50:00Z",
+    "startTime": "2026-12-29T06:02:47Z",
+    "endTime": "2026-12-29T08:26:10Z",
+    "ttl": "2027-01-05T05:50:00.000Z",
+    "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "gcQIlcQvzyc",
+    "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+    "title": "【VCR STORY】#14  今日の大型成功するといいな～【ぶいすぽ/兎咲ミミ】",
+    "thumbnail": "https://i.ytimg.com/vi/gcQIlcQvzyc/mqdefault.jpg?v=6b33764e",
+    "url": "https://www.youtube.com/watch?v=gcQIlcQvzyc",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T09:00:00Z",
+    "startTime": "2026-12-29T09:03:58Z",
+    "ttl": "2027-01-05T09:00:00.000Z",
+    "streamerId": "tosaki_mimi"
+  },
+  {
+    "id": "19xf6UtY3X0",
+    "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+    "title": "【VCR STORY】#15 そろそろだ【ぶいすぽっ！/ 藍沢エマ】",
+    "thumbnail": "https://i.ytimg.com/vi/19xf6UtY3X0/mqdefault.jpg?v=6b33773c",
+    "url": "https://www.youtube.com/watch?v=19xf6UtY3X0",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T09:00:00Z",
+    "ttl": "2027-01-05T09:00:00.000Z",
+    "streamerId": "aizawa_ema"
+  },
+  {
+    "id": "HmpL6OvN_KI",
+    "channelId": "UCD5W21JqNMv_tV9nfjvF9sw",
+    "title": "【 VCR STORY 】銃系メカニック【 ぶいすぽっ！/紫宮るな 】",
+    "thumbnail": "https://i.ytimg.com/vi/HmpL6OvN_KI/mqdefault.jpg?v=6b337693",
+    "url": "https://www.youtube.com/watch?v=HmpL6OvN_KI",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T09:00:00Z",
+    "startTime": "2026-12-29T09:04:31Z",
+    "ttl": "2027-01-05T09:00:00.000Z",
+    "streamerId": "shinomiya_runa"
   },
   {
     "id": "V3HpVVADMNQ",
@@ -19,8 +68,21 @@
     "url": "https://www.youtube.com/watch?v=V3HpVVADMNQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T04:00:00Z",
+    "startTime": "2026-12-29T04:00:07Z",
     "ttl": "2027-01-05T04:00:00.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "N2o3EXofTss",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【Pokémon Champions】SAVOGE チーム如月✨みんなで勝つぞー！！#PR【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/N2o3EXofTss/mqdefault.jpg?v=6b3343a5",
+    "url": "https://www.youtube.com/watch?v=N2o3EXofTss",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T08:45:00Z",
+    "startTime": "2026-12-29T08:54:04Z",
+    "ttl": "2027-01-05T08:45:00.000Z",
+    "streamerId": "tsumugi_kokage"
   },
   {
     "id": "NWKXVCo_Bhc",
@@ -34,6 +96,17 @@
     "streamerId": "remia_aotsuki"
   },
   {
+    "id": "ou4hsAcHfq4",
+    "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
+    "title": "【APEX LEGENDS】solo ranked grind !!【#VSPOEN #AryaKuroha】",
+    "thumbnail": "https://i.ytimg.com/vi/ou4hsAcHfq4/mqdefault.jpg?v=6b31adbe",
+    "url": "https://www.youtube.com/watch?v=ou4hsAcHfq4",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T22:00:00Z",
+    "ttl": "2027-01-05T22:00:00.000Z",
+    "streamerId": "arya_kuroha"
+  },
+  {
     "id": "pjSdRbhXLbI",
     "channelId": "UCKSpM183c85d5V2cW5qaUjA",
     "title": "【Big Walk】 with friends!! yay!! 【#VSPOEN #NarinMikure】",
@@ -41,6 +114,8 @@
     "url": "https://www.youtube.com/watch?v=pjSdRbhXLbI",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T02:45:00Z",
+    "startTime": "2026-12-29T02:50:19Z",
+    "endTime": "2026-12-29T07:51:37Z",
     "ttl": "2027-01-05T02:45:00.000Z",
     "streamerId": "narin_mikure"
   },
@@ -63,6 +138,8 @@
     "url": "https://www.youtube.com/watch?v=rhwsGTi4_YM",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T03:00:00Z",
+    "startTime": "2026-12-29T03:01:12Z",
+    "endTime": "2026-12-29T07:50:35Z",
     "ttl": "2027-01-05T03:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
@@ -76,5 +153,17 @@
     "scheduledStartTime": "2026-12-29T10:00:00Z",
     "ttl": "2027-01-05T10:00:00.000Z",
     "streamerId": "juno_umezono"
+  },
+  {
+    "id": "316911215217",
+    "channelId": "ren_kisaragi__",
+    "title": "SAVOGE Pokémon Champions ひいらぎの王者決定戦 チーム如月勝つぞ～～～～～ #PR",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren_kisaragi__-320x180.jpg",
+    "url": "https://www.twitch.tv/ren_kisaragi__",
+    "scheduledStartTime": "2026-12-29T08:56:55Z",
+    "startTime": "2026-12-29T08:56:55Z",
+    "platform": "twitch",
+    "ttl": "2027-01-05T08:56:55.000Z",
+    "streamerId": "kisaragi_ren"
   }
 ]
