@@ -1,14 +1,37 @@
 [
   {
+    "id": "C-FNM1Jvfok",
+    "channelId": "UCyLGcqYs7RsBb3L0SJfzGYA",
+    "title": "朝日を浴びよっ【ぶいすぽっ！/花芽すみれ】",
+    "thumbnail": "https://i.ytimg.com/vi/C-FNM1Jvfok/mqdefault.jpg?v=6b32fa3d",
+    "url": "https://www.youtube.com/watch?v=C-FNM1Jvfok",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T00:30:00Z",
+    "startTime": "2026-12-29T00:39:24Z",
+    "ttl": "2027-01-05T00:30:00.000Z",
+    "streamerId": "kaga_sumire"
+  },
+  {
     "id": "V3HpVVADMNQ",
     "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
     "title": "【ELDEN RING】今、ぼくの剣が世界に牙を剥く＃５【夢野あかり/ぶいすぽっ！】",
     "thumbnail": "https://i.ytimg.com/vi/V3HpVVADMNQ/mqdefault.jpg?v=6b318655",
     "url": "https://www.youtube.com/watch?v=V3HpVVADMNQ",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-29T06:00:00Z",
-    "ttl": "2027-01-05T06:00:00.000Z",
+    "scheduledStartTime": "2026-12-29T04:00:00Z",
+    "ttl": "2027-01-05T04:00:00.000Z",
     "streamerId": "yumeno_akari"
+  },
+  {
+    "id": "NWKXVCo_Bhc",
+    "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
+    "title": "【UNARCHIVED KARAOKE】 New Outfit, Old Songs! 🎤🎶 【#VSPOEN #RemiaAotsuki】",
+    "thumbnail": "https://i.ytimg.com/vi/NWKXVCo_Bhc/mqdefault.jpg?v=6b32c0e8",
+    "url": "https://www.youtube.com/watch?v=NWKXVCo_Bhc",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T15:00:00Z",
+    "ttl": "2027-01-05T15:00:00.000Z",
+    "streamerId": "remia_aotsuki"
   },
   {
     "id": "pjSdRbhXLbI",
@@ -17,9 +40,20 @@
     "thumbnail": "https://i.ytimg.com/vi/pjSdRbhXLbI/mqdefault.jpg?v=6b2fd4d8",
     "url": "https://www.youtube.com/watch?v=pjSdRbhXLbI",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-29T03:00:00Z",
-    "ttl": "2027-01-05T03:00:00.000Z",
+    "scheduledStartTime": "2026-12-29T02:45:00Z",
+    "ttl": "2027-01-05T02:45:00.000Z",
     "streamerId": "narin_mikure"
+  },
+  {
+    "id": "DY7NPXkpxyw",
+    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
+    "title": "【VCR STORY】今日も楽しみましょう！！Let's have fun again today!!【#VSPOEN #RikoSolari】",
+    "thumbnail": "https://i.ytimg.com/vi/DY7NPXkpxyw/mqdefault.jpg?v=6b32b7fa",
+    "url": "https://www.youtube.com/watch?v=DY7NPXkpxyw",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-29T10:00:00Z",
+    "ttl": "2027-01-05T10:00:00.000Z",
+    "streamerId": "riko_solari"
   },
   {
     "id": "rhwsGTi4_YM",
@@ -41,17 +75,6 @@
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T10:00:00Z",
     "ttl": "2027-01-05T10:00:00.000Z",
-    "streamerId": "juno_umezono"
-  },
-  {
-    "id": "HelpNsscCLU",
-    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
-    "title": "◤Silver Palace◢ IF HOT WHY EVIL ? | #JunoUmezono #VSPOEN",
-    "thumbnail": "https://i.ytimg.com/vi/HelpNsscCLU/mqdefault.jpg?v=6b30b7f4",
-    "url": "https://www.youtube.com/watch?v=HelpNsscCLU",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-29T04:00:00Z",
-    "ttl": "2027-01-05T04:00:00.000Z",
     "streamerId": "juno_umezono"
   }
 ]
