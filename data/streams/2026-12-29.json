@@ -106,12 +106,13 @@
   {
     "id": "Ye-7VyBx2bM",
     "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
-    "title": "【EscapeFromTARKOV】きょうもきょうとて w/釈迦s,ぎるる,ととさん,でゅーく【ぶいすぽっ！/神成きゅぴ】",
-    "thumbnail": "https://i.ytimg.com/vi/Ye-7VyBx2bM/mqdefault.jpg?v=6b33f513",
+    "title": "【EscapeFromTARKOV】きょうもきょうとて w/釈迦s,ぎるる,ととさん→solo→でゅーく【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/Ye-7VyBx2bM/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=Ye-7VyBx2bM",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T18:00:00Z",
     "startTime": "2026-12-29T18:07:08Z",
+    "endTime": "2026-12-30T04:23:10Z",
     "ttl": "2027-01-05T18:00:00.000Z",
     "streamerId": "kaminari_qpi"
   },
@@ -236,11 +237,12 @@
     "id": "ou4hsAcHfq4",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【APEX LEGENDS】solo ranked grind !!【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/ou4hsAcHfq4/mqdefault.jpg?v=6b31adbe",
+    "thumbnail": "https://i.ytimg.com/vi/ou4hsAcHfq4/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=ou4hsAcHfq4",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-29T22:00:00Z",
     "startTime": "2026-12-29T22:00:34Z",
+    "endTime": "2026-12-30T05:15:44Z",
     "ttl": "2027-01-05T22:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -297,18 +299,6 @@
     "streamerId": "juno_umezono"
   },
   {
-    "id": "323082199899",
-    "channelId": "aryakuroha",
-    "title": "✦ washed player solo ranks",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-29T22:00:20Z",
-    "startTime": "2026-12-29T22:00:20Z",
-    "platform": "twitch",
-    "ttl": "2027-01-05T22:00:20.000Z",
-    "streamerId": "arya_kuroha"
-  },
-  {
     "id": "316989122035",
     "channelId": "ren_kisaragi__",
     "title": "すべりこみイン#14",
@@ -343,5 +333,17 @@
     "platform": "twitch",
     "ttl": "2027-01-05T10:19:22.000Z",
     "streamerId": "shiranami_ramune"
+  },
+  {
+    "id": "323082199899",
+    "channelId": "aryakuroha",
+    "title": "✦ washed player solo ranks",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/8de030f5e88bb7783261_aryakuroha_323082199899_1798581620//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2972531746",
+    "scheduledStartTime": "2026-12-29T22:00:29Z",
+    "startTime": "2026-12-29T22:00:29Z",
+    "platform": "twitch",
+    "ttl": "2027-01-05T22:00:29.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
