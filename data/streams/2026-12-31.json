@@ -1,5 +1,17 @@
 [
   {
+    "id": "5Ds9jjp4i1A",
+    "channelId": "UCuI5XaO-6VkOEhHao6ij7JA",
+    "title": "【#ぶいすぽ年末カウントダウン2026】会場定点カメラ配信",
+    "thumbnail": "https://i.ytimg.com/vi/5Ds9jjp4i1A/mqdefault.jpg?v=6b2cba12",
+    "url": "https://www.youtube.com/watch?v=5Ds9jjp4i1A",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T00:00:00Z",
+    "startTime": "2026-12-31T00:00:12Z",
+    "ttl": "2027-01-07T00:00:00.000Z",
+    "streamerId": "vspo_official"
+  },
+  {
     "id": "Ej6CwVv4OAo",
     "channelId": "UCuI5XaO-6VkOEhHao6ij7JA",
     "title": "【#ぶいすぽお焚き上げ2026】2026年総決算！ぶいすぽお焚き上げ ～マシュマロも焼くよ～【#ぶいすぽ年末カウントダウン2026】",
@@ -22,15 +34,16 @@
     "streamerId": "vspo_official"
   },
   {
-    "id": "5Ds9jjp4i1A",
-    "channelId": "UCuI5XaO-6VkOEhHao6ij7JA",
-    "title": "【#ぶいすぽ年末カウントダウン2026】会場定点カメラ配信",
-    "thumbnail": "https://i.ytimg.com/vi/5Ds9jjp4i1A/mqdefault.jpg?v=6b2cba12",
-    "url": "https://www.youtube.com/watch?v=5Ds9jjp4i1A",
+    "id": "mVoUAkQIcC8",
+    "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+    "title": "【雑談】2027年はどんな年になるかな～来年の抱負を考える【ぶいすぽっ！ / 紡木こかげ】",
+    "thumbnail": "https://i.ytimg.com/vi/mVoUAkQIcC8/mqdefault.jpg?v=6b35d381",
+    "url": "https://www.youtube.com/watch?v=mVoUAkQIcC8",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-31T00:00:00Z",
-    "ttl": "2027-01-07T00:00:00.000Z",
-    "streamerId": "vspo_official"
+    "scheduledStartTime": "2026-12-31T04:10:00Z",
+    "startTime": "2026-12-31T04:18:43Z",
+    "ttl": "2027-01-07T04:10:00.000Z",
+    "streamerId": "tsumugi_kokage"
   },
   {
     "id": "4KLEuIwxf9E",
@@ -84,6 +97,7 @@
     "url": "https://www.youtube.com/watch?v=BPOA43sPm64",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T04:00:00Z",
+    "startTime": "2026-12-31T04:07:14Z",
     "ttl": "2027-01-07T04:00:00.000Z",
     "streamerId": "juno_umezono"
   },

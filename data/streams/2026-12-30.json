@@ -68,11 +68,12 @@
     "id": "L7YHkjm9Fzs",
     "channelId": "UCF_U2GCKHvDz52jWdizppIA",
     "title": "【朝雑談】2026年今年最後の＿＿。【空澄セナ/ぶいすぽっ！】",
-    "thumbnail": "https://i.ytimg.com/vi/L7YHkjm9Fzs/mqdefault.jpg?v=6b3585f6",
+    "thumbnail": "https://i.ytimg.com/vi/L7YHkjm9Fzs/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=L7YHkjm9Fzs",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-30T23:00:00Z",
     "startTime": "2026-12-30T23:05:09Z",
+    "endTime": "2026-12-31T01:51:04Z",
     "ttl": "2027-01-06T23:00:00.000Z",
     "streamerId": "asumi_sena"
   },
@@ -210,11 +211,12 @@
     "id": "mWKcNmZOvyU",
     "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
     "title": "【朝活雑談】　配信納め！！今年も一年ありがとうございました！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-    "thumbnail": "https://i.ytimg.com/vi/mWKcNmZOvyU/mqdefault.jpg?v=6b357e51",
+    "thumbnail": "https://i.ytimg.com/vi/mWKcNmZOvyU/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=mWKcNmZOvyU",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-30T22:30:00Z",
     "startTime": "2026-12-30T22:31:02Z",
+    "endTime": "2026-12-31T00:32:37Z",
     "ttl": "2027-01-06T22:30:00.000Z",
     "streamerId": "choya_hanabi"
   },
@@ -261,7 +263,7 @@
     "id": "EtaNuVIwxx8",
     "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
     "title": "【Counter-Strike 2】  Last Premier of the Year 2026!!  【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/EtaNuVIwxx8/mqdefault.jpg?v=6b319dd2",
+    "thumbnail": "https://i.ytimg.com/vi/EtaNuVIwxx8/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=EtaNuVIwxx8",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-30T15:00:00Z",
@@ -274,11 +276,12 @@
     "id": "r5o2rBhjWkM",
     "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
     "title": "【APEX LEGENDS】solo ranked for fun【#VSPOEN #AryaKuroha】",
-    "thumbnail": "https://i.ytimg.com/vi/r5o2rBhjWkM/mqdefault.jpg?v=6b31b185",
+    "thumbnail": "https://i.ytimg.com/vi/r5o2rBhjWkM/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=r5o2rBhjWkM",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-30T23:00:00Z",
     "startTime": "2026-12-30T23:01:18Z",
+    "endTime": "2026-12-31T04:11:31Z",
     "ttl": "2027-01-06T23:00:00.000Z",
     "streamerId": "arya_kuroha"
   },
@@ -307,18 +310,6 @@
     "endTime": "2026-12-30T08:45:31Z",
     "ttl": "2027-01-06T04:15:00.000Z",
     "streamerId": "juno_umezono"
-  },
-  {
-    "id": "322979406042",
-    "channelId": "aryakuroha",
-    "title": "✦ solo rank is so fun",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aryakuroha-320x180.jpg",
-    "url": "https://www.twitch.tv/aryakuroha",
-    "scheduledStartTime": "2026-12-30T23:01:03Z",
-    "startTime": "2026-12-30T23:01:03Z",
-    "platform": "twitch",
-    "ttl": "2027-01-06T23:01:03.000Z",
-    "streamerId": "arya_kuroha"
   },
   {
     "id": "316928047090",
@@ -367,5 +358,17 @@
     "platform": "twitch",
     "ttl": "2027-01-06T15:02:15.000Z",
     "streamerId": "remia_aotsuki"
+  },
+  {
+    "id": "322979406042",
+    "channelId": "aryakuroha",
+    "title": "✦ solo rank is so fun",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/5283368f82546fd868fe_aryakuroha_322979406042_1798671663//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2973542794",
+    "scheduledStartTime": "2026-12-30T23:01:11Z",
+    "startTime": "2026-12-30T23:01:11Z",
+    "platform": "twitch",
+    "ttl": "2027-01-06T23:01:11.000Z",
+    "streamerId": "arya_kuroha"
   }
 ]
