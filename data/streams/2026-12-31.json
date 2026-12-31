@@ -1,5 +1,18 @@
 [
   {
+    "id": "_9-QMSgxNaU",
+    "channelId": "UCuI5XaO-6VkOEhHao6ij7JA",
+    "title": "【#ぶいすぽ年末カウントダウン2026】年越しカウントダウンイベント生配信",
+    "thumbnail": "https://i.ytimg.com/vi/_9-QMSgxNaU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=_9-QMSgxNaU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T13:20:00Z",
+    "startTime": "2026-12-31T13:20:08Z",
+    "endTime": "2026-12-31T15:07:53Z",
+    "ttl": "2027-01-07T13:20:00.000Z",
+    "streamerId": "vspo_official"
+  },
+  {
     "id": "5Ds9jjp4i1A",
     "channelId": "UCuI5XaO-6VkOEhHao6ij7JA",
     "title": "【#ぶいすぽ年末カウントダウン2026】会場定点カメラ配信",
@@ -26,37 +39,66 @@
     "streamerId": "vspo_official"
   },
   {
-    "id": "_9-QMSgxNaU",
-    "channelId": "UCuI5XaO-6VkOEhHao6ij7JA",
-    "title": "【#ぶいすぽ年末カウントダウン2026】年越しカウントダウンイベント生配信",
-    "thumbnail": "https://i.ytimg.com/vi/_9-QMSgxNaU/mqdefault.jpg?v=6b2cbabe",
-    "url": "https://www.youtube.com/watch?v=_9-QMSgxNaU",
+    "id": "cLvrtY3Cdi4",
+    "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
+    "title": "2026→2027　振り返りながら年越し(^_-)-☆",
+    "thumbnail": "https://i.ytimg.com/vi/cLvrtY3Cdi4/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=cLvrtY3Cdi4",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-31T13:20:00Z",
-    "ttl": "2027-01-07T13:20:00.000Z",
-    "streamerId": "vspo_official"
+    "scheduledStartTime": "2026-12-31T13:30:00Z",
+    "startTime": "2026-12-31T13:38:44Z",
+    "endTime": "2026-12-31T15:17:51Z",
+    "ttl": "2027-01-07T13:30:00.000Z",
+    "streamerId": "ichinose_uruha"
   },
   {
     "id": "1ceeyqxcuYI",
     "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
-    "title": "【 APEX 】２０２７もよろしく【 ぶいすぽっ！胡桃のあ 】",
-    "thumbnail": "https://i.ytimg.com/vi/1ceeyqxcuYI/mqdefault.jpg?v=6b362555",
+    "title": "【 年越し雑談】APEX➡２０２７もよろしく【 ぶいすぽっ！胡桃のあ 】",
+    "thumbnail": "https://i.ytimg.com/vi/1ceeyqxcuYI/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=1ceeyqxcuYI",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T09:50:00Z",
     "startTime": "2026-12-31T09:54:09Z",
+    "endTime": "2026-12-31T17:28:00Z",
     "ttl": "2027-01-07T09:50:00.000Z",
     "streamerId": "kurumi_noah"
+  },
+  {
+    "id": "YyPwY9xUpAs",
+    "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+    "title": "適当にメンバーと遊んだり話したりするだけ",
+    "thumbnail": "https://i.ytimg.com/vi/YyPwY9xUpAs/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=YyPwY9xUpAs",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T16:35:00Z",
+    "startTime": "2026-12-31T16:40:30Z",
+    "endTime": "2026-12-31T19:38:17Z",
+    "ttl": "2027-01-07T16:35:00.000Z",
+    "streamerId": "hanabusa_lisa"
+  },
+  {
+    "id": "bCd2XZMt4ag",
+    "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
+    "title": "【EscapeFromTARKOV】あけおめ w/釈迦s【ぶいすぽっ！/神成きゅぴ】",
+    "thumbnail": "https://i.ytimg.com/vi/bCd2XZMt4ag/mqdefault.jpg?v=6b36a11a",
+    "url": "https://www.youtube.com/watch?v=bCd2XZMt4ag",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T18:35:00Z",
+    "startTime": "2026-12-31T18:40:01Z",
+    "ttl": "2027-01-07T18:35:00.000Z",
+    "streamerId": "kaminari_qpi"
   },
   {
     "id": "hLsJSSdKI50",
     "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
     "title": "【雑談】今年もありがとうございました&お疲れさまでした！【ぶいすぽっ！/ 藍沢エマ】",
-    "thumbnail": "https://i.ytimg.com/vi/hLsJSSdKI50/mqdefault.jpg?v=6b3647d1",
+    "thumbnail": "https://i.ytimg.com/vi/hLsJSSdKI50/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=hLsJSSdKI50",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T12:17:19Z",
     "startTime": "2026-12-31T12:20:55Z",
+    "endTime": "2026-12-31T13:56:38Z",
     "ttl": "2027-01-07T12:17:19.000Z",
     "streamerId": "aizawa_ema"
   },
@@ -64,10 +106,12 @@
     "id": "U9aYopb-wW0",
     "channelId": "UCzUNASdzI4PV5SlqtYwAkKQ",
     "title": "【 年越し 】年を、超そう。【 ぶいすぽっ！ / 小森めと 】",
-    "thumbnail": "https://i.ytimg.com/vi/U9aYopb-wW0/mqdefault.jpg?v=6b363076",
+    "thumbnail": "https://i.ytimg.com/vi/U9aYopb-wW0/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=U9aYopb-wW0",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T14:00:00Z",
+    "startTime": "2026-12-31T13:54:28Z",
+    "endTime": "2026-12-31T15:58:33Z",
     "ttl": "2027-01-07T14:00:00.000Z",
     "streamerId": "komori_met"
   },
@@ -88,13 +132,26 @@
     "id": "SMLjLRl2skI",
     "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
     "title": "年末年始を千燈ゆうひと過ごす配信",
-    "thumbnail": "https://i.ytimg.com/vi/SMLjLRl2skI/mqdefault.jpg?v=6b361dfa",
+    "thumbnail": "https://i.ytimg.com/vi/SMLjLRl2skI/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=SMLjLRl2skI",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T09:20:00Z",
     "startTime": "2026-12-31T09:22:23Z",
+    "endTime": "2026-12-31T16:11:12Z",
     "ttl": "2027-01-07T09:20:00.000Z",
     "streamerId": "sendo_yuuhi"
+  },
+  {
+    "id": "aP4odFxFy1g",
+    "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
+    "title": "【歌枠】明けましておめでたいので歌います【ぶいすぽっ！ #銀城サイネ 】",
+    "thumbnail": "https://i.ytimg.com/vi/aP4odFxFy1g/mqdefault.jpg?v=6b367e70",
+    "url": "https://www.youtube.com/watch?v=aP4odFxFy1g",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T19:00:00Z",
+    "startTime": "2026-12-31T19:34:00Z",
+    "ttl": "2027-01-07T19:00:00.000Z",
+    "streamerId": "ginjo_saine"
   },
   {
     "id": "Pag7r5zYrcg",
@@ -110,17 +167,6 @@
     "streamerId": "tatsumaki_chise"
   },
   {
-    "id": "4KLEuIwxf9E",
-    "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
-    "title": "【ESPORTS MANAGER 2026】  Can I make the best CS2 team before the year end?! 【#VSPOEN #RemiaAotsuki】",
-    "thumbnail": "https://i.ytimg.com/vi/4KLEuIwxf9E/mqdefault.jpg?v=6b3416a2",
-    "url": "https://www.youtube.com/watch?v=4KLEuIwxf9E",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-31T14:00:00Z",
-    "ttl": "2027-01-07T14:00:00.000Z",
-    "streamerId": "remia_aotsuki"
-  },
-  {
     "id": "sJBb0s_a3jk",
     "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
     "title": "【ATTACK ON TITAN 3】I'm the armored titan and he's the colossal lol【#VSPOEN #RikoSolari】",
@@ -128,6 +174,8 @@
     "url": "https://www.youtube.com/watch?v=sJBb0s_a3jk",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T14:00:00Z",
+    "startTime": "2026-12-31T14:00:35Z",
+    "endTime": "2026-12-31T17:52:18Z",
     "ttl": "2027-01-07T14:00:00.000Z",
     "streamerId": "riko_solari"
   },
@@ -138,9 +186,21 @@
     "thumbnail": "https://i.ytimg.com/vi/uX5uS9lZdtM/mqdefault.jpg?v=6b31667f",
     "url": "https://www.youtube.com/watch?v=uX5uS9lZdtM",
     "platform": "youtube",
-    "scheduledStartTime": "2026-12-31T21:30:00Z",
-    "ttl": "2027-01-07T21:30:00.000Z",
+    "scheduledStartTime": "2026-12-31T22:00:00Z",
+    "ttl": "2027-01-07T22:00:00.000Z",
     "streamerId": "riko_solari"
+  },
+  {
+    "id": "OnTJe1Xz3XQ",
+    "channelId": "@erissuzukami",
+    "title": "【歌枠 / karaoke】 new years karaoke / zatsu !!! 【#VSPOEN #ErisSuzukami】",
+    "thumbnail": "https://i.ytimg.com/vi/OnTJe1Xz3XQ/mqdefault.jpg?v=6b3682b7",
+    "url": "https://www.youtube.com/watch?v=OnTJe1Xz3XQ",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T21:00:00Z",
+    "startTime": "2026-12-31T20:32:01Z",
+    "ttl": "2027-01-07T21:00:00.000Z",
+    "streamerId": "eris_suzukami"
   },
   {
     "id": "ZQB1XvEVOjo",
@@ -151,6 +211,7 @@
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T09:00:00Z",
     "startTime": "2026-12-31T09:04:03Z",
+    "endTime": "2026-12-31T20:31:16Z",
     "ttl": "2027-01-07T09:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
@@ -178,17 +239,5 @@
     "platform": "twitch",
     "ttl": "2027-01-07T05:35:39.000Z",
     "streamerId": "kisaragi_ren"
-  },
-  {
-    "id": "eyJzZWdtZW50SUQiOiJkMTlhMGQ5MC04NjZjLTQ3MDItYjQ2Yy0xZjlkMDIyNjQ2MGMiLCJpc29ZZWFyIjoyMDI2LCJpc29XZWVrIjo1M30=",
-    "channelId": "remiaaotsuki",
-    "title": "EU faceit elo gain?",
-    "thumbnail": "",
-    "url": "https://www.twitch.tv/remiaaotsuki",
-    "scheduledStartTime": "2026-12-31T15:00:00Z",
-    "startTime": "2026-12-31T15:00:00Z",
-    "platform": "twitch",
-    "ttl": "2027-01-07T15:00:00.000Z",
-    "streamerId": "remia_aotsuki"
   }
 ]
