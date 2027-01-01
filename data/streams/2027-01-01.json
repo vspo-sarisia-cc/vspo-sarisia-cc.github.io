@@ -158,11 +158,12 @@
     "id": "0_7j-bwHNNQ",
     "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
     "title": "【魔法少女ノ魔女裁判】ガチ初見まのさば行くぞ‼️青髪の子かわいいな～【 ぶいすぽっ！ / 千燈ゆうひ 】",
-    "thumbnail": "https://i.ytimg.com/vi/0_7j-bwHNNQ/mqdefault.jpg?v=6b37a46f",
+    "thumbnail": "https://i.ytimg.com/vi/0_7j-bwHNNQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=0_7j-bwHNNQ",
     "platform": "youtube",
     "scheduledStartTime": "2027-01-01T13:05:00Z",
     "startTime": "2027-01-01T13:07:13Z",
+    "endTime": "2027-01-01T19:58:55Z",
     "ttl": "2027-01-08T13:05:00.000Z",
     "streamerId": "sendo_yuuhi"
   },
@@ -201,6 +202,7 @@
     "platform": "youtube",
     "scheduledStartTime": "2027-01-01T15:45:00Z",
     "startTime": "2027-01-01T15:45:49Z",
+    "endTime": "2027-01-01T21:01:39Z",
     "ttl": "2027-01-08T15:45:00.000Z",
     "streamerId": "remia_aotsuki"
   },
@@ -234,12 +236,12 @@
     "id": "316421503443",
     "channelId": "remiaaotsuki",
     "title": "new year, new fear",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_remiaaotsuki-320x180.jpg",
-    "url": "https://www.twitch.tv/remiaaotsuki",
-    "scheduledStartTime": "2027-01-01T15:45:43Z",
-    "startTime": "2027-01-01T15:45:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/cb3e46da92df9fdfaa6b_remiaaotsuki_316421503443_1798818343//thumb/thumb0-320x180.jpg",
+    "url": "https://www.twitch.tv/videos/2974975535",
+    "scheduledStartTime": "2027-01-01T15:45:53Z",
+    "startTime": "2027-01-01T15:45:53Z",
     "platform": "twitch",
-    "ttl": "2027-01-08T15:45:43.000Z",
+    "ttl": "2027-01-08T15:45:53.000Z",
     "streamerId": "remia_aotsuki"
   }
 ]
