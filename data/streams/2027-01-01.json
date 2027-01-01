@@ -18,6 +18,7 @@
     "url": "https://www.youtube.com/watch?v=ICyBM7c3y1M",
     "platform": "youtube",
     "scheduledStartTime": "2027-01-01T01:00:00Z",
+    "startTime": "2027-01-01T00:57:41Z",
     "ttl": "2027-01-08T01:00:00.000Z",
     "streamerId": "yumeno_akari"
   },
@@ -53,5 +54,16 @@
     "scheduledStartTime": "2027-01-01T03:00:00Z",
     "ttl": "2027-01-08T03:00:00.000Z",
     "streamerId": "narin_mikure"
+  },
+  {
+    "id": "1pJ5ty-SlIc",
+    "channelId": "@erissuzukami",
+    "title": "【NEW YEAR'S 2027】 yes i'm doing this again LETS GOOO (2) 【 #VSPOEN #ErisSuzukami 】",
+    "thumbnail": "https://i.ytimg.com/vi/1pJ5ty-SlIc/mqdefault.jpg?v=6b36fb3d",
+    "url": "https://www.youtube.com/watch?v=1pJ5ty-SlIc",
+    "platform": "youtube",
+    "scheduledStartTime": "2027-01-01T01:30:00Z",
+    "ttl": "2027-01-08T01:30:00.000Z",
+    "streamerId": "eris_suzukami"
   }
 ]

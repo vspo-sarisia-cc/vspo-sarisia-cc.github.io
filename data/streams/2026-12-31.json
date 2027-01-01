@@ -142,14 +142,28 @@
     "streamerId": "sendo_yuuhi"
   },
   {
+    "id": "DlFedca8gKU",
+    "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
+    "title": "【謹賀新年】　あけましておめでとうございます！！！！！！！！！！　【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+    "thumbnail": "https://i.ytimg.com/vi/DlFedca8gKU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=DlFedca8gKU",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T22:45:00Z",
+    "startTime": "2026-12-31T22:47:12Z",
+    "endTime": "2027-01-01T00:42:30Z",
+    "ttl": "2027-01-07T22:45:00.000Z",
+    "streamerId": "choya_hanabi"
+  },
+  {
     "id": "aP4odFxFy1g",
     "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
     "title": "【歌枠】明けましておめでたいので歌います【ぶいすぽっ！ #銀城サイネ 】",
-    "thumbnail": "https://i.ytimg.com/vi/aP4odFxFy1g/mqdefault.jpg?v=6b367e70",
+    "thumbnail": "https://i.ytimg.com/vi/aP4odFxFy1g/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=aP4odFxFy1g",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T19:00:00Z",
     "startTime": "2026-12-31T19:34:00Z",
+    "endTime": "2026-12-31T20:59:40Z",
     "ttl": "2027-01-07T19:00:00.000Z",
     "streamerId": "ginjo_saine"
   },
@@ -167,10 +181,23 @@
     "streamerId": "tatsumaki_chise"
   },
   {
+    "id": "uX5uS9lZdtM",
+    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
+    "title": "NEW YEAR COUNTDOWN!!! BYE BYE 2026!!!!【#VSPOEN #RikoSolari】",
+    "thumbnail": "https://i.ytimg.com/vi/uX5uS9lZdtM/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uX5uS9lZdtM",
+    "platform": "youtube",
+    "scheduledStartTime": "2026-12-31T22:30:00Z",
+    "startTime": "2026-12-31T22:31:13Z",
+    "endTime": "2027-01-01T00:30:24Z",
+    "ttl": "2027-01-07T22:30:00.000Z",
+    "streamerId": "riko_solari"
+  },
+  {
     "id": "sJBb0s_a3jk",
     "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
     "title": "【ATTACK ON TITAN 3】I'm the armored titan and he's the colossal lol【#VSPOEN #RikoSolari】",
-    "thumbnail": "https://i.ytimg.com/vi/sJBb0s_a3jk/mqdefault.jpg?v=6b3166ee",
+    "thumbnail": "https://i.ytimg.com/vi/sJBb0s_a3jk/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=sJBb0s_a3jk",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T14:00:00Z",
@@ -180,25 +207,15 @@
     "streamerId": "riko_solari"
   },
   {
-    "id": "uX5uS9lZdtM",
-    "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
-    "title": "NEW YEAR COUNTDOWN!!! BYE BYE 2026!!!!【#VSPOEN #RikoSolari】",
-    "thumbnail": "https://i.ytimg.com/vi/uX5uS9lZdtM/mqdefault.jpg?v=6b31667f",
-    "url": "https://www.youtube.com/watch?v=uX5uS9lZdtM",
-    "platform": "youtube",
-    "scheduledStartTime": "2026-12-31T22:00:00Z",
-    "ttl": "2027-01-07T22:00:00.000Z",
-    "streamerId": "riko_solari"
-  },
-  {
     "id": "OnTJe1Xz3XQ",
     "channelId": "@erissuzukami",
     "title": "【歌枠 / karaoke】 new years karaoke / zatsu !!! 【#VSPOEN #ErisSuzukami】",
-    "thumbnail": "https://i.ytimg.com/vi/OnTJe1Xz3XQ/mqdefault.jpg?v=6b3682b7",
+    "thumbnail": "https://i.ytimg.com/vi/OnTJe1Xz3XQ/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=OnTJe1Xz3XQ",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T21:00:00Z",
     "startTime": "2026-12-31T20:32:01Z",
+    "endTime": "2027-01-01T01:04:21Z",
     "ttl": "2027-01-07T21:00:00.000Z",
     "streamerId": "eris_suzukami"
   },
@@ -206,7 +223,7 @@
     "id": "ZQB1XvEVOjo",
     "channelId": "@erissuzukami",
     "title": "【NEW YEAR'S 2027】 yes i'm doing this again LETS GOOO (1) 【 #VSPOEN #ErisSuzukami 】",
-    "thumbnail": "https://i.ytimg.com/vi/ZQB1XvEVOjo/mqdefault.jpg?v=6b2de3e9",
+    "thumbnail": "https://i.ytimg.com/vi/ZQB1XvEVOjo/mqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=ZQB1XvEVOjo",
     "platform": "youtube",
     "scheduledStartTime": "2026-12-31T09:00:00Z",
