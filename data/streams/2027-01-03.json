@@ -20,5 +20,16 @@
     "scheduledStartTime": "2027-01-03T03:00:00Z",
     "ttl": "2027-01-10T03:00:00.000Z",
     "streamerId": "narin_mikure"
+  },
+  {
+    "id": "zz02Chjo5xk",
+    "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
+    "title": "◤ZATSU◢ new year zatsu ! lets talk about our goals | #JunoUmezono #VSPOEN",
+    "thumbnail": "https://i.ytimg.com/vi/zz02Chjo5xk/mqdefault.jpg?v=6b39014c",
+    "url": "https://www.youtube.com/watch?v=zz02Chjo5xk",
+    "platform": "youtube",
+    "scheduledStartTime": "2027-01-03T04:00:00Z",
+    "ttl": "2027-01-10T04:00:00.000Z",
+    "streamerId": "juno_umezono"
   }
 ]
